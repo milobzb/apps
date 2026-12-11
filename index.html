@@ -4,84 +4,151 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps by Emanuel Botros</title>
-<meta name="description" content="iPhone apps made by Emanuel Botros, with support and privacy policies for each one.">
+<meta name="description" content="iPhone apps made by Emanuel Botros, with support and privacy pages for each one.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: proud, simple shelf of a solo maker's apps.
-   IDEA: an app shelf, each app a tile like an icon on a home screen.
-   PICTURE: a big grid of colored app tiles up top.
-   COLOUR and TYPE: white, near black, one bright accent per app; Archivo wide for titles.
-   LAYOUT: title, the shelf of apps, then the coming soon row and contact. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#5b5b5b,#a9a9a9);--card:light-dark(#f4f4f2,#1a1a1a);--line:light-dark(#e5e5e2,#2a2a2a);--red:#e4002b}
+/* VOICE: proud maker's shelf, confident and playful.
+   IDEA: an iPhone home screen. The apps live on a phone, so the page does too.
+   PICTURE: a big phone in the hero holding every app icon on a warm wallpaper.
+   COLOUR and TYPE: ink #0f1222 band, each app brings its own colour; Archivo wide.
+   LAYOUT: hero band (title left, phone right), then one big row per app, then contact. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0f1a);--ink:light-dark(#121420,#eef0f6);--soft:light-dark(#585b66,#a5a9b8);--card:light-dark(#fff,#161927);--line:light-dark(#e6e4dc,#252a3d);--band:#0f1222}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:118%;font-weight:850;line-height:1.05;margin:0;text-wrap:balance}
 a{color:inherit}
-.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{border-top:8px solid var(--ink);padding-block:40px 18px}
-.top h1{font-size:clamp(36px,6vw,52px)}
-.top p{color:var(--soft);margin:10px 0 0;max-width:56ch}
+.hero{background:var(--band);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-block:56px 0}
+.hero h1{font-size:clamp(38px,5.4vw,52px)}
+.hero p{color:#b9bdd0;font-size:17.5px;max-width:40ch;margin:16px 0 26px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;padding-bottom:56px}
+.stats b{display:block;font-size:34px;font-stretch:118%;font-weight:850;line-height:1}
+.stats span{color:#8f94ab;font-size:14px}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/15;border-radius:44px 44px 0 0;padding:14px 14px 0;background:#2a2e44;box-shadow:0 0 0 2px #3b4160,0 30px 80px rgba(0,0,0,.5);margin-top:10px}
+.screen{height:100%;border-radius:32px 32px 0 0;background:radial-gradient(120% 90% at 20% 0%,#ff9a6b 0%,#f05d8a 35%,#6b4ce6 75%,#2b2a8f 100%);padding:40px 18px 0;display:grid;grid-template-columns:repeat(3,1fr);align-content:start;gap:18px 14px;position:relative}
+.screen::before{content:"";position:absolute;top:12px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:12px;background:#0b0c14}
+.cell{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);text-align:center}
+.cell .ic{width:100%;max-width:64px;aspect-ratio:1;border-radius:22%;overflow:hidden;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.ic svg,.ic img{display:block;width:100%;height:100%}
+.clock{grid-column:1/-1;text-align:center;color:#fff;margin:4px 0 2px;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.clock b{display:block;font-size:52px;font-weight:700;line-height:1;font-stretch:100%}
+.clock span{font-size:13px;opacity:.9}
+.dock{position:absolute;left:12px;right:12px;bottom:14px;padding:12px;border-radius:26px;background:rgba(255,255,255,.22);backdrop-filter:blur(8px);display:grid;grid-template-columns:repeat(3,1fr);gap:14px;justify-items:center}
+.dock .ic{width:100%;max-width:56px;aspect-ratio:1;border-radius:22%;overflow:hidden}
+.pop{animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:40px}.stats{padding-bottom:20px}.phone{width:min(260px,80%)}}
 </style>
-<header class="top wrap">
-  <h1>Apps by Emanuel Botros</h1>
-  <p>Small iPhone apps, made solo in Orlando. Every app has its own support and privacy page below.</p>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Apps by Emanuel Botros</h1>
+      <p>Small, fun iPhone apps, designed and built solo in Orlando. Every app has its own support and privacy page right here.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="phone" aria-hidden="true"><div class="screen" id="screen"></div></div>
+  </div>
 </header>
 
 <style>
-.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px;padding:22px 0 10px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:10px}
-.icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 26px/1 Archivo,sans-serif;font-stretch:112%;box-shadow:inset 0 -6px 0 rgba(0,0,0,.14)}
-.app h3{font-size:21px}
-.app p{margin:0;color:var(--soft);font-size:15px;flex:1}
-.links{display:flex;flex-wrap:wrap;gap:8px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:14px}
-.links a.main{background:var(--ink);color:var(--bg)}
-.links span{color:var(--soft);font-size:13px;align-self:center}
-h2.sec{font-size:clamp(24px,3.4vw,32px);margin-top:28px;padding-top:16px;border-top:3px solid var(--ink)}
+.list{padding-block:48px 10px;display:grid;gap:18px}
+.list h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:4px}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px 26px 22px 22px;position:relative;overflow:hidden}
+.row::after{content:"";position:absolute;inset:0 auto 0 0;width:150px;background:var(--c);opacity:.12;pointer-events:none}
+.row .ic{width:120px;height:120px;border-radius:27px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.18);position:relative;z-index:1}
+.row h3{font-size:clamp(22px,2.6vw,28px)}
+.row p{margin:6px 0 0;color:var(--soft);max-width:60ch}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:10px;vertical-align:middle;font-stretch:100%}
+.tag.live{background:#d9f5df;color:#17692d}.tag.soon{background:#ffe9c7;color:#8a5200}
+.acts{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.acts a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap;border:1.5px solid var(--ink)}
+.acts a.main{background:var(--ink);color:var(--bg)}
+.acts .mail{color:var(--soft);font-size:13.5px;white-space:nowrap}
+@media(max-width:760px){.row{grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px;align-items:start}.row .ic{width:84px;height:84px;border-radius:19px}.row::after{width:104px}.row::after{display:none}.row{border-top:6px solid var(--c)}.acts{grid-column:1/-1;flex-direction:column}.acts a{width:100%;white-space:normal;text-align:center}.acts .mail{white-space:normal}.tag{margin:6px 0 0;display:table}}
 </style>
-<main class="wrap">
-  <h2 class="sec">Out now and on the way</h2>
-  <div class="shelf" id="shelf"></div>
+<main class="wrap list">
+  <h2>The apps</h2>
+  <div id="rows" style="display:grid;gap:18px"></div>
 </main>
 
 <style>
-.contact{padding-block:30px 50px}
-.contact h2{font-size:clamp(24px,3.4vw,32px);padding-top:16px;border-top:3px solid var(--ink);margin-bottom:8px}
-.contact p{margin:0;color:var(--soft)}
-.contact a{color:var(--red);font-weight:600;white-space:nowrap}
+.contact{padding-block:40px 60px}
+.contact .box{background:var(--band);color:#fff;border-radius:28px;padding:30px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.contact h2{font-size:clamp(24px,3.2vw,30px)}
+.contact p{margin:6px 0 0;color:#b9bdd0}
+.contact a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;background:#fff;color:#0f1222;font-weight:800;text-decoration:none}
 </style>
-<section class="contact wrap">
-  <h2>Contact</h2>
-  <p>Questions about any app: <a href="mailto:emanuelbotros@gmail.com">emanuelbotros@gmail.com</a></p>
+<section class="wrap contact">
+  <div class="box">
+    <div><h2>Questions about any app?</h2><p>Email emanuelbotros@gmail.com and you'll hear back soon.</p></div>
+    <a href="mailto:emanuelbotros@gmail.com">Email support</a>
+  </div>
 </section>
 
 <script>
 {
-  // To add an app: copy a line. "page" is its support and privacy page.
-  // Put a new app's page in a folder named after it (like snuggleshell/index.html) and set page to that folder.
+  // Each app: name, colour, blurb, status ('live' or 'soon'), page (support and privacy),
+  // store (App Store link, once live), icon (a real icon image, optional; otherwise the drawn art is used).
   const APPS = [
-    { name: 'SnuggleShell', color: '#5E9E36', blurb: 'A clingy, dramatic turtle pet for couples. Pair up, send boops and write open-when letters.', page: 'snuggleshell/' },
-    { name: 'CoinChop', color: '#E0A100', blurb: 'Split bills five ways, plus games for deciding who pays.', page: 'https://coinchop.carrd.co' },
-    { name: 'SushiSense', color: '#E4572E', blurb: 'Your sushi companion.', page: '' },
-    { name: 'DuelDrop', color: '#3157D5', blurb: 'Track your 1v1 rivalries.', page: '' },
-    { name: 'FocusForge', color: '#8A5A2B', blurb: 'A focus timer that builds a pixel world while you work.', page: '' },
-    { name: 'HeroHaul', color: '#C8102E', blurb: 'Track your comic book collection.', page: '' },
+    { id: 'snuggleshell', name: 'SnuggleShell', color: '#5E9E36', status: 'soon', page: 'snuggleshell/', icon: 'snuggleshell/icon.png',
+      blurb: 'A clingy, dramatic turtle pet for couples. Pair your turtles, send boops and moments, write open-when letters and count down to your next date.' },
+    { id: 'coinchop', name: 'CoinChop', color: '#2F80ED', status: 'live', page: 'coinchop/', icon: 'coinchop/icon.png', store: 'https://apps.apple.com/app/id6774874979',
+      blurb: 'Split any bill five ways, from roommates to trips, plus spin wheels and party games for deciding who pays.' },
+    { id: 'sushisense', name: 'SushiSense', color: '#C0392B', status: 'live', page: 'sushisense/', icon: 'sushisense/icon.png', store: 'https://apps.apple.com/app/id6775671107',
+      blurb: 'Your sushi companion. Learn what you are eating and keep track of what you love.' },
+    { id: 'dueldrop', name: 'DuelDrop', color: '#1A6BFF', status: 'live', page: 'dueldrop/', icon: 'dueldrop/icon.png', store: 'https://apps.apple.com/app/id6776932425',
+      blurb: 'Track every 1v1 rivalry with your friends: who won, the streaks, and the bragging rights.' },
+    { id: 'focusforge', name: 'FocusForge', color: '#C2702B', status: 'soon',
+      blurb: 'A focus timer that reveals a pixel art world tile by tile while you stay on task.' },
+    { id: 'herohaul', name: 'HeroHaul', color: '#C8102E', status: 'soon',
+      blurb: 'Scan and track your comic book collection, with values, charts and backups.' },
   ];
+
+  // Drawn icons for apps without an icon image yet
+  const ART = {
+    snuggleshell: '<rect width="100" height="100" fill="#DFF2F6"/><ellipse cx="50" cy="92" rx="70" ry="22" fill="#7CC152"/><circle cx="72" cy="52" r="13" fill="#CFEF7E"/><circle cx="69" cy="50" r="2" fill="#222"/><circle cx="77" cy="50" r="2" fill="#222"/><path d="M24 70a26 24 0 0 1 52 0z" fill="#5E9E36"/><rect x="22" y="68" width="56" height="6" rx="3" fill="#CFEF7E"/>',
+    coinchop: '<rect width="100" height="100" fill="#FFD24A"/><circle cx="50" cy="52" r="30" fill="#E8A400"/><circle cx="50" cy="52" r="23" fill="#FFC21A"/><text x="50" y="62" font-family="Archivo,sans-serif" font-weight="900" font-size="28" text-anchor="middle" fill="#9a6400">$</text><path d="M26 22l48 60" stroke="#fff" stroke-width="7" stroke-linecap="round"/>',
+    sushisense: '<rect width="100" height="100" fill="#FFE4D6"/><ellipse cx="50" cy="66" rx="32" ry="12" fill="#C9C0B4"/><rect x="18" y="40" width="64" height="26" rx="13" fill="#fff"/><path d="M18 46q32-20 64 0v6q-32-14-64 0z" fill="#F06A3B"/><path d="M28 44l6 6M44 40l6 7M60 40l6 7" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+    dueldrop: '<rect width="100" height="100" fill="#2443B8"/><path d="M24 24l40 40M76 24L36 64" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M58 70l12-12M42 70L30 58" stroke="#FFC21A" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="82" r="6" fill="#FFC21A"/>',
+    focusforge: '<rect width="100" height="100" fill="#8FD3FF"/><rect y="56" width="100" height="44" fill="#5DB33A"/><rect x="0" y="44" width="25" height="12" fill="#2F7F2A"/><rect x="25" y="36" width="25" height="20" fill="#3E9A33"/><rect x="50" y="48" width="25" height="8" fill="#2F7F2A"/><rect x="62" y="16" width="16" height="16" fill="#FFD24A"/><rect x="0" y="0" width="50" height="25" fill="#C2702B" opacity=".9"/><rect x="50" y="76" width="50" height="24" fill="#C2702B" opacity=".9"/>',
+    herohaul: '<rect width="100" height="100" fill="#C8102E"/><path d="M50 14l9 20 22 3-16 15 4 22-19-10-19 10 4-22-16-15 22-3z" fill="#FFD24A"/><path d="M28 74h44v12H28z" fill="#fff"/><path d="M32 78h36" stroke="#C8102E" stroke-width="3"/>',
+  };
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  document.getElementById('shelf').innerHTML = APPS.map((a) => `
-    <article class="app">
-      <div class="icon" style="background:${esc(a.color)}">${esc(a.name[0])}</div>
-      <h3>${esc(a.name)}</h3>
-      <p>${esc(a.blurb)}</p>
-      <div class="links">${a.page ? `<a class="main" href="${esc(a.page)}">Support and privacy</a>` : '<span>Support: emanuelbotros@gmail.com</span>'}</div>
+  const icon = (a) => a.icon
+    ? `<img src="${esc(a.icon)}" alt="">`
+    : `<svg viewBox="0 0 100 100" aria-hidden="true">${ART[a.id] || `<rect width="100" height="100" fill="${esc(a.color)}"/>`}</svg>`;
+
+  const live = APPS.filter((a) => a.status === 'live').length;
+  document.getElementById('stats').innerHTML =
+    `<div><b>${APPS.length}</b><span>apps</span></div><div><b>${live}</b><span>on the App Store</span></div><div><b>1</b><span>developer</span></div>`;
+
+  const d = new Date();
+  const day = d.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
+  document.getElementById('screen').innerHTML =
+    `<div class="clock"><b>9:41</b><span>${esc(day)}</span></div>` +
+    APPS.map((a, i) => `<div class="cell pop" style="animation-delay:${i * 70}ms"><div class="ic">${icon(a)}</div>${esc(a.name)}</div>`).join('') +
+    `<div class="dock">${APPS.filter((a) => a.status === 'live').slice(0, 3).map((a) => `<div class="ic">${icon(a)}</div>`).join('')}</div>`;
+
+  document.getElementById('rows').innerHTML = APPS.map((a) => `
+    <article class="row" style="--c:${esc(a.color)}">
+      <div class="ic">${icon(a)}</div>
+      <div>
+        <h3>${esc(a.name)}<span class="tag ${a.status === 'live' ? 'live' : 'soon'}">${a.status === 'live' ? 'On the App Store' : 'Coming soon'}</span></h3>
+        <p>${esc(a.blurb)}</p>
+      </div>
+      <div class="acts">
+        ${a.store ? `<a class="main" href="${esc(a.store)}">View on the App Store</a>` : ''}
+        ${a.page ? `<a href="${esc(a.page)}">Support and privacy</a>` : '<span class="mail">Support: emanuelbotros@gmail.com</span>'}
+      </div>
     </article>`).join('');
 }
 </script>

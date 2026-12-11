@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoinChop privacy and support</title>
+<meta name="description" content="Support and privacy policy for CoinChop, an iPhone app by Emanuel Botros.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly and plain, in the app's own colors.
+   IDEA: the app's App Store page, with the policy in its fine print.
+   PICTURE: the real app icon, large, floating over the app's color band with soft rings.
+   COLOUR and TYPE: CoinChop's own palette; Archivo Black for titles, Nunito for text.
+   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#FFF8F0,#14171F);--ink:light-dark(#1F2A37,#EEF1F6);--soft:light-dark(#5E6673,#A8B0BD);--card:light-dark(#FFFFFF,#1B2030);--line:light-dark(#EFE4D6,#2A3142);--acc:#2F80ED;--acc2:#F2711C;--band:#1F2A37}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+a{color:var(--acc);font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
+.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,52px)}
+.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
+.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
+.btns .a1{background:#fff;color:#111}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
+.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
+.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
+.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
+.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <a class="back" href="../">All apps by Emanuel Botros</a>
+      <h1>CoinChop</h1>
+      <div class="tag">Split! Play! Settle!</div>
+      <p>A free bill splitter with party games built in. Split anything five ways, settle up, and let a spin of the wheel decide who pays.</p>
+      <div class="btns"><a class="a1" href="https://apps.apple.com/app/id6774874979">View on the App Store</a><a class="a2" href="#support">Get support</a></div>
+    </div>
+    <div class="stage"><img src="icon.png" alt="CoinChop app icon"></div>
+  </div>
+</header>
+
+<style>
+.feat{padding-block:44px 8px}
+.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
+.f b{display:block;font-size:17px;margin-bottom:4px}
+.f span{color:var(--soft);font-size:15px}
+.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
+.f:nth-child(even) i{background:var(--acc2)}
+</style>
+<section class="wrap feat">
+  <h2>What's inside</h2>
+  <div class="grid"><div class="f"><i></i><b>Five ways to split</b><span>Bill Split, Roommate, Trip, Recurring and Gift modes for every kind of shared cost.</span></div><div class="f"><i></i><b>Games that decide</b><span>Spin the Wheel, Weighted Spin, Hot Potato and Dare Wheel for when nobody wants to pay.</span></div><div class="f"><i></i><b>Handy tools</b><span>Quick Split, a currency converter, spending insights and group profiles.</span></div><div class="f"><i></i><b>Make it yours</b><span>Six color themes, and your splits sync across your devices.</span></div></div>
+</section>
+
+<style>
+.sup{padding-block:30px 6px}
+.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.sup h2{font-size:26px}
+.sup p{margin:4px 0 0;color:var(--soft)}
+.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
+.mail{white-space:nowrap}
+</style>
+<section class="wrap sup" id="support">
+  <div class="box">
+    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuelbotros@gmail.com</span> and you'll hear back soon.</p></div>
+    <a class="m" href="mailto:emanuelbotros@gmail.com">Email support</a>
+  </div>
+</section>
+
+<style>
+.pol{padding-block:34px 40px}.pol>*{max-width:720px}
+.pol h2.t{font-size:clamp(30px,4.4vw,40px)}
+.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
+.pol h3{font-size:22px;margin:24px 0 6px}
+.pol p{margin:0}
+</style>
+<main class="wrap pol">
+  <h2 class="t">Privacy policy</h2>
+  <p class="date">Last updated December 10, 2026</p>
+  <p>CoinChop is made by Emanuel Botros. This policy explains what the app stores and why.</p>
+  <h3>What CoinChop collects</h3><p>When you create an account, CoinChop stores your name and email address. The splits, groups and settings you create are saved to your account so they sync across your devices.</p><h3>How it is used</h3><p>Your information is used only to run the app: signing you in and keeping your splits in sync. CoinChop uses Google Firebase for sign in and for storing your data.</p><h3>What CoinChop does not do</h3><p>No ads, no third party analytics, and your data is never sold or shared for advertising.</p><h3>Deleting your account</h3><p>Open the menu in the app and tap Delete Account. This permanently deletes your account and all your splits. You can also email emanuelbotros@gmail.com to ask for deletion.</p><h3>Children</h3><p>CoinChop is not meant for children under 13 and does not knowingly collect their information.</p>
+  <h3>Changes and contact</h3>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuelbotros@gmail.com</span>.</p>
+</main>
+
+<style>
+footer{background:var(--band);color:#fff;padding-block:22px}
+footer p{margin:0;font-weight:700}footer a{color:#fff}
+</style>
+<footer><div class="wrap"><p>CoinChop by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+</body>
+</html>
