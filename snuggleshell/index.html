@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnuggleShell privacy and support</title>
+<meta name="claude:search" content="Support and privacy policy page for SnuggleShell, an iPhone virtual pet app for couples. Visitors read what data the app stores, how location and notifications work, how to delete their data, and how to contact support. Soft mint and turtle green page with a drawn turtle at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain, reassuring. A privacy page for a sweet app.
+   IDEA: a little care card tucked inside a turtle's shell.
+   PICTURE: a drawn turtle on a grassy hill under a sky.
+   COLOUR and TYPE: sky #DFF2F6, turtle green #5E9E36, deep #2F6B2A, pink accent #E37FA1; Baloo 2 titles, Nunito body.
+   LAYOUT: one calm column, hero scene on top, sections with plain headings, contact at the end. */
+:root{color-scheme:light dark;--bg:light-dark(#F7FBF4,#0F1A12);--sky:light-dark(#DFF2F6,#16302A);--ink:light-dark(#22301F,#E4EFE0);--soft:light-dark(#53624F,#AFC2AA);--green:light-dark(#5E9E36,#7CC152);--deep:light-dark(#2F6B2A,#A9DE86);--pink:light-dark(#C2537A,#F2A3BF);--card:light-dark(#fff,#16241A);--line:light-dark(#E3EFDB,#24382A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;color:var(--deep);line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--pink);font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sky);padding:36px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,6vw,52px)}
+.hero p{color:var(--soft);font-size:17px;margin:10px 0 26px;max-width:34ch}
+.scene{width:100%;height:auto;display:block}
+.bob{animation:bob 3.6s ease-in-out infinite;transform-origin:150px 150px}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}.hero p{margin-bottom:6px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>SnuggleShell</h1>
+      <p>A clingy, dramatic turtle for the two of you. Pair your turtles, send boops and moments, write open-when letters, and count down to your next date.</p>
+    </div>
+    <svg class="scene" viewBox="0 0 300 200" role="img" aria-label="A smiling green turtle on a grassy hill">
+      <defs>
+        <radialGradient id="shell" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#9FD36F"/><stop offset="1" stop-color="#4E8A2C"/></radialGradient>
+        <radialGradient id="skin" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#E2F9A0"/><stop offset="1" stop-color="#B7DF63"/></radialGradient>
+      </defs>
+      <ellipse cx="150" cy="210" rx="210" ry="58" fill="#8CC85A"/>
+      <ellipse cx="150" cy="214" rx="190" ry="48" fill="#6FB043"/>
+      <ellipse cx="152" cy="168" rx="70" ry="9" fill="#3E7A22" opacity=".35"/>
+      <g class="bob">
+        <ellipse cx="104" cy="160" rx="14" ry="10" fill="url(#skin)"/>
+        <ellipse cx="196" cy="160" rx="14" ry="10" fill="url(#skin)"/>
+        <circle cx="222" cy="118" r="30" fill="url(#skin)"/>
+        <circle cx="214" cy="112" r="4.5" fill="#22301F"/><circle cx="234" cy="112" r="4.5" fill="#22301F"/>
+        <circle cx="215.5" cy="110.5" r="1.5" fill="#fff"/><circle cx="235.5" cy="110.5" r="1.5" fill="#fff"/>
+        <path d="M216 124q8 7 16 0" stroke="#22301F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <circle cx="207" cy="123" r="4" fill="#F2A3BF" opacity=".8"/><circle cx="243" cy="123" r="4" fill="#F2A3BF" opacity=".8"/>
+        <path d="M82 150a68 58 0 0 1 136 0z" fill="url(#shell)"/>
+        <path d="M82 150a68 58 0 0 1 136 0" fill="none" stroke="#3E7A22" stroke-width="3"/>
+        <path d="M128 112l22-12 22 12-4 24h-36z" fill="none" stroke="#3E7A22" stroke-width="2.5" stroke-linejoin="round" opacity=".7"/>
+        <path d="M100 132l28-20M200 132l-28-20M132 136l-10 14M168 136l10 14" stroke="#3E7A22" stroke-width="2.5" opacity=".6"/>
+        <rect x="78" y="146" width="144" height="10" rx="5" fill="#C9E98E"/>
+        <path d="M156 42c-6-9-20-3-14 8l14 13 14-13c6-11-8-17-14-8z" fill="#E37FA1"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+main{padding:34px 0 10px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:20px 22px;margin-bottom:28px}
+.card h2{font-size:24px;margin-bottom:4px}
+.card p{margin:0}
+section{margin-bottom:26px}
+section h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:8px}
+section p,section li{color:var(--ink)}
+section ul{padding-left:20px;margin:8px 0}
+section li{margin-bottom:4px}
+.date{color:var(--soft);font-size:14px;margin:0 0 22px}
+.mail{white-space:nowrap}
+</style>
+<main class="wrap">
+  <div class="card">
+    <h2>Support</h2>
+    <p>Questions, bugs or ideas? Email <a class="mail" href="mailto:emanuelbotros@gmail.com">emanuelbotros@gmail.com</a> and you'll hear back as soon as possible.</p>
+  </div>
+
+  <h2 style="font-size:clamp(30px,4.6vw,40px)">Privacy policy</h2>
+  <p class="date">Last updated December 10, 2026</p>
+
+  <section>
+    <p>SnuggleShell is made by Emanuel Botros. This policy explains what the app stores, where it goes, and why.</p>
+  </section>
+
+  <section>
+    <h2>On your phone only</h2>
+    <p>Your turtle, streak, album, date memories, food journal, photos and settings are saved on your phone. Photos you add stay on your phone and are never uploaded.</p>
+  </section>
+
+  <section>
+    <h2>When you pair with your partner</h2>
+    <p>Pairing uses Google Firebase. The app creates an anonymous account, with no email or password, and stores these in a private space that only you and your partner can read:</p>
+    <ul>
+      <li>the name you type and the turtle you picked</li>
+      <li>letters, daily notes, turtle moments, greetings and boops you send each other</li>
+      <li>your shared countdown, Phone-down date and Shell Mode status</li>
+      <li>a push notification token, so your partner's turtle can reach you</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Location</h2>
+    <p>Location is only used if you allow it, and only while the app is open. If you turn on Together mode, your approximate location (rounded to about 100 meters) is shared with your partner's app so the turtles know when you're together. The app also uses a rough location (about 1 kilometer) to get your local weather from Open-Meteo. Location is never tracked in the background.</p>
+  </section>
+
+  <section>
+    <h2>Notifications</h2>
+    <p>Turtle reminders are scheduled on your phone. Messages from your partner are delivered through Expo's push notification service.</p>
+  </section>
+
+  <section>
+    <h2>What SnuggleShell doesn't do</h2>
+    <p>No ads, no tracking and no analytics. Your data is never sold or shared with anyone other than the services above that make the app work.</p>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <p>In the app, go to Me, then Delete all my data. This deletes your pairing and everything shared in it from both phones, your account, and everything saved on your phone.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>SnuggleShell is not meant for children under 13.</p>
+  </section>
+
+  <section>
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <a class="mail" href="mailto:emanuelbotros@gmail.com">emanuelbotros@gmail.com</a>.</p>
+  </section>
+</main>
+
+<style>
+footer{background:var(--green);color:#fff;padding:22px 0;margin-top:20px}
+footer p{margin:0;font-weight:700}
+</style>
+<footer><div class="wrap"><p>SnuggleShell by Emanuel Botros · <a href="../" style="color:#fff">All apps</a></p></div></footer>
+
+</body>
+</html>

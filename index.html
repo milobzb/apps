@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps by Emanuel Botros</title>
+<meta name="description" content="iPhone apps made by Emanuel Botros, with support and privacy policies for each one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proud, simple shelf of a solo maker's apps.
+   IDEA: an app shelf, each app a tile like an icon on a home screen.
+   PICTURE: a big grid of colored app tiles up top.
+   COLOUR and TYPE: white, near black, one bright accent per app; Archivo wide for titles.
+   LAYOUT: title, the shelf of apps, then the coming soon row and contact. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#5b5b5b,#a9a9a9);--card:light-dark(#f4f4f2,#1a1a1a);--line:light-dark(#e5e5e2,#2a2a2a);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-top:8px solid var(--ink);padding-block:40px 18px}
+.top h1{font-size:clamp(36px,6vw,52px)}
+.top p{color:var(--soft);margin:10px 0 0;max-width:56ch}
+</style>
+<header class="top wrap">
+  <h1>Apps by Emanuel Botros</h1>
+  <p>Small iPhone apps, made solo in Orlando. Every app has its own support and privacy page below.</p>
+</header>
+
+<style>
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px;padding:22px 0 10px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 26px/1 Archivo,sans-serif;font-stretch:112%;box-shadow:inset 0 -6px 0 rgba(0,0,0,.14)}
+.app h3{font-size:21px}
+.app p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.links a.main{background:var(--ink);color:var(--bg)}
+.links span{color:var(--soft);font-size:13px;align-self:center}
+h2.sec{font-size:clamp(24px,3.4vw,32px);margin-top:28px;padding-top:16px;border-top:3px solid var(--ink)}
+</style>
+<main class="wrap">
+  <h2 class="sec">Out now and on the way</h2>
+  <div class="shelf" id="shelf"></div>
+</main>
+
+<style>
+.contact{padding-block:30px 50px}
+.contact h2{font-size:clamp(24px,3.4vw,32px);padding-top:16px;border-top:3px solid var(--ink);margin-bottom:8px}
+.contact p{margin:0;color:var(--soft)}
+.contact a{color:var(--red);font-weight:600;white-space:nowrap}
+</style>
+<section class="contact wrap">
+  <h2>Contact</h2>
+  <p>Questions about any app: <a href="mailto:emanuelbotros@gmail.com">emanuelbotros@gmail.com</a></p>
+</section>
+
+<script>
+{
+  // To add an app: copy a line. "page" is its support and privacy page.
+  // Put a new app's page in a folder named after it (like snuggleshell/index.html) and set page to that folder.
+  const APPS = [
+    { name: 'SnuggleShell', color: '#5E9E36', blurb: 'A clingy, dramatic turtle pet for couples. Pair up, send boops and write open-when letters.', page: 'snuggleshell/' },
+    { name: 'CoinChop', color: '#E0A100', blurb: 'Split bills five ways, plus games for deciding who pays.', page: 'https://coinchop.carrd.co' },
+    { name: 'SushiSense', color: '#E4572E', blurb: 'Your sushi companion.', page: '' },
+    { name: 'DuelDrop', color: '#3157D5', blurb: 'Track your 1v1 rivalries.', page: '' },
+    { name: 'FocusForge', color: '#8A5A2B', blurb: 'A focus timer that builds a pixel world while you work.', page: '' },
+    { name: 'HeroHaul', color: '#C8102E', blurb: 'Track your comic book collection.', page: '' },
+  ];
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  document.getElementById('shelf').innerHTML = APPS.map((a) => `
+    <article class="app">
+      <div class="icon" style="background:${esc(a.color)}">${esc(a.name[0])}</div>
+      <h3>${esc(a.name)}</h3>
+      <p>${esc(a.blurb)}</p>
+      <div class="links">${a.page ? `<a class="main" href="${esc(a.page)}">Support and privacy</a>` : '<span>Support: emanuelbotros@gmail.com</span>'}</div>
+    </article>`).join('');
+}
+</script>
+</body>
+</html>
