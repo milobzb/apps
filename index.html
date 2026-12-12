@@ -107,10 +107,6 @@ a{color:inherit}
       blurb: 'Your sushi companion. Learn what you are eating and keep track of what you love.' },
     { id: 'dueldrop', name: 'DuelDrop', color: '#1A6BFF', status: 'live', page: 'dueldrop/', icon: 'dueldrop/icon.png', store: 'https://apps.apple.com/app/id6776932425',
       blurb: 'Track every 1v1 rivalry with your friends: who won, the streaks, and the bragging rights.' },
-    { id: 'focusforge', name: 'FocusForge', color: '#C2702B', status: 'soon',
-      blurb: 'A focus timer that reveals a pixel art world tile by tile while you stay on task.' },
-    { id: 'herohaul', name: 'HeroHaul', color: '#C8102E', status: 'soon',
-      blurb: 'Scan and track your comic book collection, with values, charts and backups.' },
   ];
 
   // Drawn icons for apps without an icon image yet
@@ -119,8 +115,6 @@ a{color:inherit}
     coinchop: '<rect width="100" height="100" fill="#FFD24A"/><circle cx="50" cy="52" r="30" fill="#E8A400"/><circle cx="50" cy="52" r="23" fill="#FFC21A"/><text x="50" y="62" font-family="Archivo,sans-serif" font-weight="900" font-size="28" text-anchor="middle" fill="#9a6400">$</text><path d="M26 22l48 60" stroke="#fff" stroke-width="7" stroke-linecap="round"/>',
     sushisense: '<rect width="100" height="100" fill="#FFE4D6"/><ellipse cx="50" cy="66" rx="32" ry="12" fill="#C9C0B4"/><rect x="18" y="40" width="64" height="26" rx="13" fill="#fff"/><path d="M18 46q32-20 64 0v6q-32-14-64 0z" fill="#F06A3B"/><path d="M28 44l6 6M44 40l6 7M60 40l6 7" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
     dueldrop: '<rect width="100" height="100" fill="#2443B8"/><path d="M24 24l40 40M76 24L36 64" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M58 70l12-12M42 70L30 58" stroke="#FFC21A" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="82" r="6" fill="#FFC21A"/>',
-    focusforge: '<rect width="100" height="100" fill="#8FD3FF"/><rect y="56" width="100" height="44" fill="#5DB33A"/><rect x="0" y="44" width="25" height="12" fill="#2F7F2A"/><rect x="25" y="36" width="25" height="20" fill="#3E9A33"/><rect x="50" y="48" width="25" height="8" fill="#2F7F2A"/><rect x="62" y="16" width="16" height="16" fill="#FFD24A"/><rect x="0" y="0" width="50" height="25" fill="#C2702B" opacity=".9"/><rect x="50" y="76" width="50" height="24" fill="#C2702B" opacity=".9"/>',
-    herohaul: '<rect width="100" height="100" fill="#C8102E"/><path d="M50 14l9 20 22 3-16 15 4 22-19-10-19 10 4-22-16-15 22-3z" fill="#FFD24A"/><path d="M28 74h44v12H28z" fill="#fff"/><path d="M32 78h36" stroke="#C8102E" stroke-width="3"/>',
   };
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const icon = (a) => a.icon
