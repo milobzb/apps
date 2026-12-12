@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusForge privacy and support</title>
+<meta name="description" content="Support and privacy policy for FocusForge: Pomodoro Pixels, an iPhone app by Emanuel Botros.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm and plain, in the app's own navy and crimson.
+   IDEA: the app's App Store page, with the policy in its fine print.
+   PICTURE: the real app icon, large, floating over the navy band with soft rings.
+   COLOUR and TYPE: FocusForge's own palette; Shrikhand for titles, Nunito for text.
+   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#F6F2E2,#001824);--ink:light-dark(#001824,#EDE8D0);--soft:light-dark(#4B6070,#9FB2BD);--card:light-dark(#FFFFFF,#00263A);--line:light-dark(#E2DCC2,#0B3B55);--acc:#C1121F;--acc2:#E04050;--band:#003049}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shrikhand",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+a{color:var(--acc);font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
+.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,52px)}
+.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
+.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
+.btns .a1{background:#fff;color:#111}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
+.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
+.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
+.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
+.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <a class="back" href="../">All apps by Emanuel Botros</a>
+      <h1>FocusForge</h1>
+      <div class="tag">Pomodoro Pixels</div>
+      <p>A focus timer that reveals a pixel art landscape as you work. Every minute you stay on task, a new piece of the world appears. All 57 scenes are free.</p>
+      <div class="btns"><a class="a2" href="#support">Get support</a><a class="a2" href="#privacy">Privacy policy</a></div>
+    </div>
+    <div class="stage"><img src="icon.png" alt="FocusForge app icon"></div>
+  </div>
+</header>
+
+<style>
+.feat{padding-block:44px 8px}
+.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
+.f b{display:block;font-size:17px;margin-bottom:4px}
+.f span{color:var(--soft);font-size:15px}
+.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
+.f:nth-child(even) i{background:var(--acc2)}
+</style>
+<section class="wrap feat">
+  <h2>What's inside</h2>
+  <div class="grid">
+    <div class="f"><i></i><b>Focus timer</b><span>Pick a preset or a custom length. The picture reveals tile by tile and finishes when your timer ends.</span></div>
+    <div class="f"><i></i><b>57 pixel scenes</b><span>All free from day one. Choose one or shuffle for a surprise.</span></div>
+    <div class="f"><i></i><b>Habits, tasks and streaks</b><span>Build daily habits, keep a task list and tag your sessions.</span></div>
+    <div class="f"><i></i><b>Friends and challenges</b><span>Add friends, run weekly challenges, try the daily challenge and forge together in rooms.</span></div>
+  </div>
+</section>
+
+<style>
+.sup{padding-block:30px 6px}
+.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.sup h2{font-size:26px}
+.sup p{margin:4px 0 0;color:var(--soft)}
+.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
+.mail{white-space:nowrap}
+</style>
+<section class="wrap sup" id="support">
+  <div class="box">
+    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+    <a class="m" href="mailto:emanuel.botros24@gmail.com">Email support</a>
+  </div>
+</section>
+
+<style>
+.pol{padding-block:34px 40px}.pol>*{max-width:720px}
+.pol h2.t{font-size:clamp(30px,4.4vw,40px)}
+.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
+.pol h3{font-size:22px;margin:24px 0 6px}
+.pol p{margin:0}
+</style>
+<main class="wrap pol" id="privacy">
+  <h2 class="t">Privacy policy</h2>
+  <p class="date">Last updated December 11, 2026</p>
+  <p>FocusForge is made by Emanuel Botros. This policy explains what the app stores, what it shares and why.</p>
+
+  <h3>What stays on your phone</h3>
+  <p>Your focus sessions, stats, coins, tasks, habits, settings, finished worlds and any custom photo you pick for a scene are saved on your phone. They are not uploaded unless you use the social features below.</p>
+
+  <h3>Accounts are optional</h3>
+  <p>You can use the timer without an account. If you create one for the social features, the app collects your email address, a username you choose and a password. Sign-in is handled by Google Firebase Authentication, so your password is stored by Firebase and never seen by me. You can also continue as a guest, which creates an anonymous account with no email.</p>
+
+  <h3>What is shared when you use the social features</h3>
+  <p>If you sign in with an account, the app stores in Google Firebase Firestore your username, your total minutes forged, your world level, your friends list, the progress of challenges you join, your daily challenge completions and the multiplayer rooms you join. Your friends can see your username and these stats. Your focus session details, tasks, habits and photos are not uploaded.</p>
+
+  <h3>Camera and photos</h3>
+  <p>FocusForge asks for photo library access only if you choose a custom picture for a scene. The photo stays on your phone and is not uploaded.</p>
+
+  <h3>Notifications</h3>
+  <p>Reminders are scheduled locally on your phone. FocusForge does not use remote push notifications.</p>
+
+  <h3>Deleting your data</h3>
+  <p>In the app, go to Settings and choose Delete account. This removes your sign-in and your profile data. Data on your phone is removed when you delete the app. You can also email me and I will delete your account for you.</p>
+
+  <h3>What FocusForge does not do</h3>
+  <p>No ads, no analytics, no tracking, no location collection and no selling of data. The only third party that handles data is Google Firebase, which runs the sign-in and the social features. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+
+  <h3>Children</h3>
+  <p>FocusForge is not meant for children under 13 and does not knowingly collect their information.</p>
+
+  <h3>Changes and contact</h3>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
+</main>
+
+<style>
+footer{background:var(--band);color:#fff;padding-block:22px}
+footer p{margin:0;font-weight:700}footer a{color:#fff}
+</style>
+<footer><div class="wrap"><p>FocusForge by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+</body>
+</html>
