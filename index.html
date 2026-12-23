@@ -33,7 +33,7 @@ a{color:inherit}
 .stats{display:flex;gap:28px;flex-wrap:wrap;padding-bottom:56px}
 .stats b{display:block;font-size:34px;font-stretch:118%;font-weight:850;line-height:1}
 .stats span{color:#8f94ab;font-size:14px}
-.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/15;border-radius:44px 44px 0 0;padding:14px 14px 0;background:#2a2e44;box-shadow:0 0 0 2px #3b4160,0 30px 80px rgba(0,0,0,.5);margin-top:10px}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/11.6;border-radius:44px 44px 0 0;padding:14px 14px 0;background:#2a2e44;box-shadow:0 0 0 2px #3b4160,0 30px 80px rgba(0,0,0,.5);margin-top:10px}
 .screen{height:100%;border-radius:32px 32px 0 0;background:radial-gradient(120% 90% at 20% 0%,#ff9a6b 0%,#f05d8a 35%,#6b4ce6 75%,#2b2a8f 100%);padding:40px 18px 0;display:grid;grid-template-columns:repeat(3,1fr);align-content:start;gap:18px 14px;position:relative}
 .screen::before{content:"";position:absolute;top:12px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:12px;background:#0b0c14}
 .cell{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);text-align:center}
@@ -42,11 +42,9 @@ a{color:inherit}
 .clock{grid-column:1/-1;text-align:center;color:#fff;margin:4px 0 2px;text-shadow:0 2px 8px rgba(0,0,0,.2)}
 .clock b{display:block;font-size:52px;font-weight:700;line-height:1;font-stretch:100%}
 .clock span{font-size:13px;opacity:.9}
-.dock{position:absolute;left:12px;right:12px;bottom:14px;padding:12px;border-radius:26px;background:rgba(255,255,255,.22);backdrop-filter:blur(8px);display:grid;grid-template-columns:repeat(3,1fr);gap:14px;justify-items:center}
-.dock .ic{width:100%;max-width:56px;aspect-ratio:1;border-radius:22%;overflow:hidden}
 .pop{animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:40px}.stats{padding-bottom:20px}.phone{width:min(260px,80%)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:40px}.stats{padding-bottom:20px}.phone{width:min(290px,88%);aspect-ratio:9/12.2}.screen{gap:18px 10px;padding-inline:14px}.cell{font-size:11px}}
 </style>
 <header class="hero">
   <div class="wrap">
@@ -99,7 +97,7 @@ a{color:inherit}
   // Each app: name, colour, blurb, status ('live' or 'soon'), page (support and privacy),
   // store (App Store link, once live), icon (a real icon image, optional; otherwise the drawn art is used).
   const APPS = [
-    { id: 'poisonedplate', name: 'PoisonedPlate', color: '#8E1524', status: 'soon', page: 'poisonedplate/', icon: 'poisonedplate/icon.png',
+    { id: 'poisonedplate', name: 'PoisonedPlate', color: '#8E1524', status: 'soon', page: 'poisonedplate/', icon: 'poisonedplate/icon.png?v=3',
       blurb: 'A candlelit mystery. One dinner guest is a poisoner, and you hold the only light. Search the table, crack the locks and rule people out before the candle dies.' },
     { id: 'snuggleshell', name: 'SnuggleShell', color: '#5E9E36', status: 'soon', page: 'snuggleshell/', icon: 'snuggleshell/icon.png',
       blurb: 'A clingy, dramatic turtle pet for couples. Pair your turtles, send boops and moments, write open-when letters and count down to your next date.' },
@@ -133,8 +131,7 @@ a{color:inherit}
   const day = d.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
   document.getElementById('screen').innerHTML =
     `<div class="clock"><b>9:41</b><span>${esc(day)}</span></div>` +
-    APPS.map((a, i) => `<div class="cell pop" style="animation-delay:${i * 70}ms"><div class="ic">${icon(a)}</div>${esc(a.name)}</div>`).join('') +
-    `<div class="dock">${APPS.filter((a) => a.status === 'live').slice(0, 3).map((a) => `<div class="ic">${icon(a)}</div>`).join('')}</div>`;
+    APPS.map((a, i) => `<div class="cell pop" style="animation-delay:${i * 70}ms"><div class="ic">${icon(a)}</div>${esc(a.name)}</div>`).join('');
 
   document.getElementById('rows').innerHTML = APPS.map((a) => `
     <article class="row" style="--c:${esc(a.color)}">
