@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoisonedPlate privacy and support</title>
+<meta name="description" content="Support and privacy policy for PoisonedPlate, a candlelit mystery puzzle for iPhone by Emanuel Botros.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap" rel="stylesheet">
+<style>
+/* IDEA: the page is a dark dinner table, lit by the visitor's own candle in the hero.
+   One night palette in both themes, because the game only happens after dark. */
+:root{color-scheme:dark;--bg:#0b0605;--ink:#f3e3c8;--soft:#bfa683;--line:#3a281b;--fire:#ffb257;--wine:#8e1524}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "IM Fell English",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--fire)}
+a:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{--x:72%;--y:46%;background:radial-gradient(520px circle at var(--x) var(--y),#d58a45 0,#8a3a20 26%,#3b1010 56%,#0b0605 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;padding-block:40px 60px}
+.back{display:inline-block;color:var(--ink);text-decoration:none;margin-bottom:26px;padding-block:8px}
+.hero h1{font-size:clamp(46px,8vw,76px)}
+.hero .tag{font-size:23px;color:#ffd9a0;margin:10px 0 12px}
+.hero p{max-width:42ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid #e9c99a;border-radius:3px;text-decoration:none;color:var(--ink);background:#0b060599}
+.stage{justify-self:center;width:min(300px,78%)}
+.stage img{display:block;width:100%;height:auto;border-radius:22.5%;box-shadow:0 30px 60px #000a}
+@media(max-width:700px){.hero{--x:30%;--y:24%}.hero .wrap{grid-template-columns:1fr;gap:22px;padding-block:22px 44px}.stage{order:-1;width:132px;justify-self:start}.back{margin-bottom:8px}}
+</style>
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <a class="back" href="../">All apps by Emanuel Botros</a>
+      <h1>PoisonedPlate</h1>
+      <p class="tag">Candlelit noir logic mystery</p>
+      <p>One guest poisoned the dish they brought. The room is dark, you hold the only candle, and it is burning down. Find out who before the boss eats.</p>
+      <div class="btns"><a href="#support">Get support</a><a href="#privacy">Privacy policy</a></div>
+    </div>
+    <div class="stage"><img src="icon.png" width="512" height="512" alt="PoisonedPlate app icon"></div>
+  </div>
+</header>
+
+<style>
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:36px max(5vw,18px) 14px;max-width:1240px;margin:auto}
+.shots figure{flex:0 0 min(232px,62vw);margin:0;scroll-snap-align:center}
+.shots img{display:block;width:100%;height:auto;border:1px solid #5b4029;border-radius:22px}
+.shots figcaption{color:var(--soft);margin-top:10px;text-align:center;line-height:1.3}
+</style>
+<section class="shots" aria-label="Screenshots" tabindex="0">
+  <figure><img src="shot1.jpg" width="590" height="1200" alt="A dinner table seen from above, lit only around the candle"><figcaption>Your finger moves the candle</figcaption></figure>
+  <figure><img src="shot2.jpg" width="590" height="1200" loading="lazy" alt="Three suspects crossed out beside a list of clues"><figcaption>Cross out anyone who does not fit</figcaption></figure>
+  <figure><img src="shot3.jpg" width="590" height="1200" loading="lazy" alt="A safe dial on the night train"><figcaption>Crack the safe on the night train</figcaption></figure>
+  <figure><img src="shot4.jpg" width="590" height="1200" loading="lazy" alt="A music box puzzle under violet candlelight at the opera"><figcaption>Play back the music box</figcaption></figure>
+  <figure><img src="shot5.jpg" width="590" height="1200" loading="lazy" alt="The casebook with portraits of the guests"><figcaption>Learn what each guest is hiding</figcaption></figure>
+</section>
+
+<style>
+.how{padding-block:40px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 44px}
+.how h2{grid-column:1/-1;font-size:clamp(32px,4.6vw,42px)}
+.how h3{font-size:24px;color:var(--fire);margin-bottom:4px}
+.how p{color:var(--soft)}
+@media(max-width:640px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap how">
+  <h2>How it plays</h2>
+  <div><h3>Search the dark</h3><p>Sealed notes are hidden on the table, under lids, in locked boxes and in invisible ink.</p></div>
+  <div><h3>Rule people out</h3><p>Check glasses, napkins and spoons, then cross out guests until only the poisoner is left. Every case has exactly one answer.</p></div>
+  <div><h3>Thirty nights, then more</h3><p>A manor, a night train, a yacht, an opera house and a snowed in lodge. After that the twists keep mixing.</p></div>
+  <div><h3>Tonight's dinner</h3><p>One new case a day, the same for everyone. Keep a streak and share your time without spoiling the answer.</p></div>
+</section>
+
+<style>
+.sup{background:var(--wine);margin-top:40px}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:32px;margin-bottom:4px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:3px;background:var(--ink);color:#2a0a0e;text-decoration:none}
+.mail{overflow-wrap:anywhere}
+</style>
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<style>
+.pol{padding-block:44px 50px}.pol>*{max-width:680px}
+.pol h2{font-size:clamp(32px,4.6vw,42px)}
+.pol .date{color:var(--soft);margin:4px 0 20px}
+.pol h3{font-size:24px;color:var(--fire);margin:26px 0 4px}
+</style>
+<main class="wrap pol" id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="date">Last updated December 23, 2026</p>
+  <p>PoisonedPlate is made by Emanuel Botros. The short version: the game does not collect any data about you.</p>
+  <h3>What stays on your phone</h3>
+  <p>Your progress, stars, daily streak, casebook, chosen candle and settings are saved on your phone with the app's local storage. They are never sent to me or to anyone else.</p>
+  <h3>No accounts, no tracking</h3>
+  <p>There is no sign in, no ads, no analytics and no third party services. The game works without an internet connection.</p>
+  <h3>Permissions</h3>
+  <p>PoisonedPlate does not ask for your camera, photos, microphone, contacts or location.</p>
+  <h3>Sharing a result</h3>
+  <p>When you tap Share, the game makes a picture on your phone and opens the iPhone share sheet. It only goes where you choose to send it.</p>
+  <h3>Deleting your data</h3>
+  <p>In the game, open Settings and tap Reset progress twice. Deleting the app also removes everything it saved.</p>
+  <h3>Children</h3>
+  <p>The game does not collect information from anyone, including children. It has a dark theme, with poison and wine as part of the story.</p>
+  <h3>If you email me</h3>
+  <p>I use your email address only to answer you.</p>
+  <h3>Changes and contact</h3>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
+</main>
+
+<style>footer{border-top:1px solid var(--line);padding-block:22px}</style>
+<footer><div class="wrap"><p>PoisonedPlate by Emanuel Botros. <a href="../">All apps</a></p></div></footer>
+<script>
+{
+  // The hero light follows the pointer, like the candle in the game
+  const h = document.getElementById('hero');
+  h.addEventListener('pointermove', (e) => {
+    const r = h.getBoundingClientRect();
+    h.style.setProperty('--x', e.clientX - r.left + 'px');
+    h.style.setProperty('--y', e.clientY - r.top + 'px');
+  });
+}
+</script>
+</body>
+</html>
