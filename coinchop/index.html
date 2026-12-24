@@ -4,96 +4,121 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CoinChop privacy and support</title>
-<meta name="description" content="Support and privacy policy for CoinChop, an iPhone app by Emanuel Botros.">
+<meta name="description" content="Support and privacy policy for CoinChop, a free bill splitter with party games for iPhone by Emanuel Botros.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: friendly and plain, in the app's own colors.
-   IDEA: the app's App Store page, with the policy in its fine print.
-   PICTURE: the real app icon, large, floating over the app's color band with soft rings.
-   COLOUR and TYPE: CoinChop's own palette; Archivo Black for titles, Nunito for text.
-   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
+/* IDEA: the end of a group dinner. The hero holds a real spin wheel that decides who pays,
+   and a split counter beside it. Navy table, blue and orange chips like the app. */
 :root{color-scheme:light dark;--bg:light-dark(#FFF8F0,#14171F);--ink:light-dark(#1F2A37,#EEF1F6);--soft:light-dark(#5E6673,#A8B0BD);--card:light-dark(#FFFFFF,#1B2030);--line:light-dark(#EFE4D6,#2A3142);--acc:#2F80ED;--acc2:#F2711C;--band:#1F2A37}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
 a{color:var(--acc);font-weight:700}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
-.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
-.hero h1{font-size:clamp(40px,6vw,52px)}
-.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
-.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
+.hero{background:var(--band);color:#fff;background-image:radial-gradient(circle at 85% 20%,#2F80ED33,transparent 45%),radial-gradient(circle at 10% 90%,#F2711C2a,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:40px 60px}
+.back{display:inline-block;color:#ffffffbf;font-weight:700;text-decoration:none;font-size:15px;padding-block:8px;margin-bottom:18px}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.id img{width:76px;height:76px;border-radius:22.5%;box-shadow:0 10px 24px #0006}
+.hero h1{font-size:clamp(42px,6.4vw,62px)}
+.hero .tag{font-size:20px;font-weight:800;color:#FFC59E;margin-bottom:12px}
+.hero p.lead{color:#ffffffd6;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
-.btns .a1{background:#fff;color:#111}.btns .soon{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:14px;background:rgba(255,255,255,.18);font-weight:800;font-size:15px}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
-.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
-.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
-.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
-.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+.btns .a1{background:#fff;color:#111}.btns .a2{border:2px solid #ffffff99;color:#fff}
+
+.table{background:#ffffff10;border:1px solid #ffffff26;border-radius:28px;padding:22px;display:grid;gap:18px;justify-items:center}
+.table h2{font-size:20px;color:#fff}
+.wheel{position:relative;width:min(280px,72vw);aspect-ratio:1}
+.wheel svg{width:100%;height:100%;display:block;transition:transform 3.6s cubic-bezier(.12,.75,.12,1)}
+.wheel::after{content:"";position:absolute;top:-6px;left:50%;translate:-50% 0;border:14px solid transparent;border-top:24px solid #fff;filter:drop-shadow(0 3px 3px #0005)}
+.hub{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:#fff;color:#1F2A37;border:0;font:800 15px "Nunito";box-shadow:0 4px 14px #0005}
+.result{min-height:28px;font-weight:800;font-size:19px;text-align:center}
+.split{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:#0003;border-radius:16px;padding:10px 14px;font-weight:700}
+.split button{width:44px;height:44px;border-radius:12px;border:0;background:#fff2;color:#fff;font-size:22px;font-weight:800}
+.split b{font-family:"Archivo Black";font-weight:400;color:#FFC59E;font-variant-numeric:tabular-nums}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;gap:28px;padding-block:20px 44px}}
 </style>
 <header class="hero">
   <div class="wrap">
     <div>
       <a class="back" href="../">All apps by Emanuel Botros</a>
-      <h1>CoinChop</h1>
-      <div class="tag">Split! Play! Settle!</div>
-      <p>A free bill splitter with party games built in. Split anything five ways, settle up, and let a spin of the wheel decide who pays.</p>
+      <div class="id"><img src="icon.png" width="256" height="256" alt="CoinChop app icon"><h1>CoinChop</h1></div>
+      <p class="tag">Split! Play! Settle!</p>
+      <p class="lead">A free bill splitter with party games built in. Split anything five ways, settle up, and when nobody wants to pay, let the wheel decide.</p>
       <div class="btns"><a class="a1" href="https://apps.apple.com/app/id6774874979">View on the App Store</a><a class="a2" href="#support">Get support</a></div>
     </div>
-    <div class="stage"><img src="icon.png" alt="CoinChop app icon"></div>
+    <div class="table" aria-label="Try it: spin the wheel">
+      <h2>Who's paying tonight?</h2>
+      <div class="wheel"><svg id="wheel" viewBox="-100 -100 200 200" role="img" aria-label="A spin wheel with five friends"></svg><button class="hub" id="spin">Spin</button></div>
+      <p class="result" id="result" aria-live="polite">Tap Spin to find out</p>
+      <div class="split" aria-live="polite"><span>$86.40 bill, split</span><button id="minus" aria-label="Fewer people">−</button><span id="ppl">4 ways</span><button id="plus" aria-label="More people">+</button><span>= <b id="each">$21.60</b> each</span></div>
+    </div>
   </div>
 </header>
 
 <style>
+.how{padding-block:54px 10px}
+.how h2,.feat h2{font-size:clamp(28px,4vw,38px);margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{position:relative;padding:22px 20px 20px;background:var(--card);border:1.5px solid var(--line);border-radius:22px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font:400 18px "Archivo Black";margin-bottom:12px}
+.steps div:nth-child(2)::before{background:var(--acc2)}
+.steps h3{font-size:20px;margin-bottom:6px}
+.steps p{color:var(--soft)}
+@media(max-width:720px){.steps{grid-template-columns:1fr}}
 .feat{padding-block:44px 8px}
-.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
-.f b{display:block;font-size:17px;margin-bottom:4px}
-.f span{color:var(--soft);font-size:15px}
-.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
-.f:nth-child(even) i{background:var(--acc2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.f{border-top:5px solid var(--acc);padding:16px 2px 0}
+.f:nth-child(even){border-color:var(--acc2)}
+.f b{display:block;font-size:18px;margin-bottom:4px}
+.f span{color:var(--soft)}
 </style>
-<section class="wrap feat">
-  <h2>What's inside</h2>
-  <div class="grid"><div class="f"><i></i><b>Five ways to split</b><span>Bill Split, Roommate, Trip, Recurring and Gift modes for every kind of shared cost.</span></div><div class="f"><i></i><b>Games that decide</b><span>Spin the Wheel, Weighted Spin, Hot Potato and Dare Wheel for when nobody wants to pay.</span></div><div class="f"><i></i><b>Handy tools</b><span>Quick Split, a currency converter, spending insights and group profiles.</span></div><div class="f"><i></i><b>Make it yours</b><span>Six color themes, and your splits sync across your devices.</span></div></div>
-</section>
-
-<style>
-.sup{padding-block:30px 6px}
-.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.sup h2{font-size:26px}
-.sup p{margin:4px 0 0;color:var(--soft)}
-.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
-.mail{white-space:nowrap}
-</style>
-<section class="wrap sup" id="support">
-  <div class="box">
-    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
-    <a class="m" href="mailto:emanuel.botros24@gmail.com">Email support</a>
+<section class="wrap how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><h3>Add the bill</h3><p>Type the total and add who was there. CoinChop works out everyone's share for you.</p></div>
+    <div><h3>Pick a mode</h3><p>Bill Split for dinner, Roommate for rent, Trip for vacations, Recurring for subscriptions and Gift for group presents.</p></div>
+    <div><h3>Settle or spin</h3><p>See who owes who, or hand it to Spin the Wheel, Hot Potato or the Dare Wheel and let fate pick.</p></div>
   </div>
 </section>
 
+<section class="wrap feat">
+  <h2>What's inside</h2>
+  <div class="grid"><div class="f"><b>Five ways to split</b><span>Bill Split, Roommate, Trip, Recurring and Gift modes for every kind of shared cost.</span></div><div class="f"><b>Games that decide</b><span>Spin the Wheel, Weighted Spin, Hot Potato and Dare Wheel for when nobody wants to pay.</span></div><div class="f"><b>Handy tools</b><span>Quick Split, a currency converter, spending insights and group profiles.</span></div><div class="f"><b>Make it yours</b><span>Six color themes, and your splits sync across your devices.</span></div></div>
+</section>
+
 <style>
-.pol{padding-block:34px 40px}.pol>*{max-width:720px}
+.sup{margin-top:50px;background:var(--acc);color:#fff}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:30px;margin-bottom:4px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;background:#fff;color:#1F2A37;text-decoration:none}
+.mail{overflow-wrap:anywhere}
+.pol{padding-block:44px 50px}.pol>*{max-width:720px}
 .pol h2.t{font-size:clamp(30px,4.4vw,40px)}
-.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
-.pol h3{font-size:22px;margin:24px 0 6px}
-.pol p{margin:0}
+.pol .date{color:var(--soft);font-size:15px;margin:4px 0 20px}
+.pol h3{font-size:21px;margin:26px 0 6px}
+footer{background:var(--band);color:#fff;padding-block:22px}
+footer p{font-weight:700}footer a{color:#fff}
 </style>
-<main class="wrap pol">
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<main class="wrap pol" id="privacy">
   <h2 class="t">Privacy policy</h2>
   <p class="date">Last updated December 10, 2026</p>
   <p>CoinChop is made by Emanuel Botros. This policy explains what the app stores and why.</p>
@@ -102,10 +127,44 @@ a{color:var(--acc);font-weight:700}
   <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
 </main>
 
-<style>
-footer{background:var(--band);color:#fff;padding-block:22px}
-footer p{margin:0;font-weight:700}footer a{color:#fff}
-</style>
 <footer><div class="wrap"><p>CoinChop by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+
+<script>
+{
+  const names = ['You', 'Sam', 'Ana', 'Leo', 'Mia'];
+  const colors = ['#2F80ED', '#F2711C', '#27AE60', '#9B51E0', '#EB5757'];
+  const svg = document.getElementById('wheel');
+  const n = names.length, step = 360 / n;
+  const pt = (deg, r) => { const a = (deg - 90) * Math.PI / 180; return [Math.cos(a) * r, Math.sin(a) * r]; };
+  let html = '';
+  names.forEach((name, i) => {
+    const [x1, y1] = pt(i * step, 96), [x2, y2] = pt((i + 1) * step, 96), [tx, ty] = pt(i * step + step / 2, 62);
+    html += `<path d="M0 0L${x1} ${y1}A96 96 0 0 1 ${x2} ${y2}Z" fill="${colors[i]}" stroke="#fff" stroke-width="2"/>`;
+    html += `<text x="${tx}" y="${ty}" fill="#fff" font-family="Archivo Black" font-size="15" text-anchor="middle" dominant-baseline="middle" transform="rotate(${i * step + step / 2} ${tx} ${ty})">${name}</text>`;
+  });
+  svg.innerHTML = html;
+
+  const lines = ['pays! Better luck next time.', 'is on the hook tonight.', 'pays. The wheel has spoken.', 'grabs the check. No refunds.'];
+  let turn = 0, busy = false;
+  const out = document.getElementById('result');
+  document.getElementById('spin').addEventListener('click', () => {
+    if (busy) return; busy = true;
+    const pick = Math.floor(Math.random() * n);
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    turn += (still ? 0 : 1800) + (360 - (turn % 360)) + (360 - (pick * step + step / 2)) % 360 + (Math.random() * step * .6 - step * .3);
+    svg.style.transform = `rotate(${turn}deg)`;
+    out.textContent = 'Spinning...';
+    setTimeout(() => { out.textContent = `${names[pick]} ${lines[Math.floor(Math.random() * lines.length)]}`; busy = false; }, still ? 50 : 3700);
+  });
+
+  let people = 4;
+  const show = () => {
+    document.getElementById('ppl').textContent = `${people} ways`;
+    document.getElementById('each').textContent = '$' + (Math.ceil(8640 / people) / 100).toFixed(2);
+  };
+  document.getElementById('minus').onclick = () => { people = Math.max(2, people - 1); show(); };
+  document.getElementById('plus').onclick = () => { people = Math.min(12, people + 1); show(); };
+}
+</script>
 </body>
 </html>

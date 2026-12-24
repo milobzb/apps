@@ -4,96 +4,135 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SnuggleShell privacy and support</title>
-<meta name="description" content="Support and privacy policy for SnuggleShell, an iPhone app by Emanuel Botros.">
+<meta name="description" content="Support and privacy policy for SnuggleShell, a clingy turtle pet for couples on iPhone by Emanuel Botros.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: friendly and plain, in the app's own colors.
-   IDEA: the app's App Store page, with the policy in its fine print.
-   PICTURE: the real app icon, large, floating over the app's color band with soft rings.
-   COLOUR and TYPE: SnuggleShell's own palette; Baloo 2 for titles, Nunito for text.
-   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
-:root{color-scheme:light dark;--bg:light-dark(#F7FBF4,#0F1A12);--ink:light-dark(#22301F,#E4EFE0);--soft:light-dark(#53624F,#AFC2AA);--card:light-dark(#FFFFFF,#16241A);--line:light-dark(#E3EFDB,#24382A);--acc:#3F8A2A;--acc2:#E37FA1;--band:#5E9E36}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* IDEA: a soft pond for two. The turtle sits in the hero and wants a boop,
+   just like in the app. Mint and leaf green with blush pink, round everything. */
+:root{color-scheme:light dark;--bg:light-dark(#F7FBF4,#0F1A12);--ink:light-dark(#22301F,#E4EFE0);--soft:light-dark(#53624F,#AFC2AA);--card:light-dark(#FFFFFF,#16241A);--line:light-dark(#E3EFDB,#24382A);--acc:#3F8A2A;--pink:#E37FA1;--band:#5E9E36}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.55 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
 a{color:var(--acc);font-weight:700}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
-.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
-.hero h1{font-size:clamp(40px,6vw,52px)}
-.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
-.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
-.btns .a1{background:#fff;color:#111}.btns .soon{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:14px;background:rgba(255,255,255,.18);font-weight:800;font-size:15px}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
-.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
-.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
-.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
-.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+.hero{background:radial-gradient(120% 90% at 80% 40%,#DFF3CF 0,#C2E5A6 45%,var(--band) 100%);color:#1C3314}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;padding-block:40px 56px}
+.back{display:inline-block;color:#1C3314c0;font-weight:700;text-decoration:none;font-size:16px;padding-block:8px;margin-bottom:14px}
+.id{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.id img{width:70px;height:70px;border-radius:22.5%;box-shadow:0 8px 20px #2a4a1a40}
+.hero h1{font-size:clamp(44px,7vw,70px);color:#1C3314}
+.hero .tag{font-size:23px;font-weight:800;color:#B2456E;margin-bottom:8px}
+.hero p.lead{max-width:44ch;color:#2E4626}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btns span,.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none}
+.btns span{background:#1C3314;color:#fff}.btns a{background:#fff;color:#1C3314}
+
+.pond{position:relative;justify-self:center;width:min(380px,92%);aspect-ratio:1.05}
+.pond::before{content:"";position:absolute;inset:auto 4% 2% 4%;height:30%;border-radius:50%;background:#7FB86A55}
+.turtle{position:absolute;inset:0;border:0;background:none;padding:0;width:100%;display:grid;place-items:end center;-webkit-tap-highlight-color:transparent}
+.turtle img{width:78%;height:auto;transform-origin:50% 100%;animation:breathe 3.2s ease-in-out infinite}
+.turtle.boop img{animation:squish .45s}
+@keyframes breathe{50%{transform:scale(1.02,.98)}}
+@keyframes squish{30%{transform:scale(1.12,.86)}60%{transform:scale(.94,1.08)}}
+.bubble{position:absolute;top:0;left:50%;translate:-50% 0;background:#fff;color:#1C3314;border-radius:18px;padding:8px 16px;font-weight:800;white-space:nowrap;box-shadow:0 6px 16px #2a4a1a30}
+.bubble::after{content:"";position:absolute;bottom:-8px;left:50%;translate:-50% 0;border:9px solid transparent;border-top-color:#fff;border-bottom:0}
+.heart{position:absolute;pointer-events:none;color:var(--pink);font-size:26px;animation:float 1.2s ease-out forwards}
+@keyframes float{to{transform:translateY(-110px) scale(1.4);opacity:0}}
+.count{position:absolute;right:0;bottom:0;background:#ffffffd0;border-radius:999px;padding:4px 14px;font-weight:800;color:#B2456E;font-size:16px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:16px;padding-block:20px 40px}.pond{width:min(320px,86%)}}
 </style>
 <header class="hero">
   <div class="wrap">
     <div>
       <a class="back" href="../">All apps by Emanuel Botros</a>
-      <h1>SnuggleShell</h1>
-      <div class="tag">A turtle for the two of you</div>
-      <p>A clingy, dramatic turtle pet for couples. Pair your turtles, send boops and moments, write open-when letters and count down to your next date.</p>
-      <div class="btns"><span class="soon">Coming soon to the App Store</span><a class="a2" href="#support">Get support</a></div>
+      <div class="id"><img src="icon.png" width="256" height="256" alt="SnuggleShell app icon"><h1>SnuggleShell</h1></div>
+      <p class="tag">A turtle for the two of you</p>
+      <p class="lead">A clingy, dramatic turtle pet for couples. Pair your turtles, send boops and moments, write open when letters and count down to your next date.</p>
+      <div class="btns"><span>Coming soon to the App Store</span><a href="#support">Get support</a></div>
     </div>
-    <div class="stage"><img src="icon.png" alt="SnuggleShell app icon"></div>
+    <div class="pond">
+      <button class="turtle" id="turtle" aria-label="Boop the turtle"><img id="timg" src="turtle.png" width="340" height="392" alt=""></button>
+      <p class="bubble" id="bubble" aria-live="polite">Boop me. I dare you.</p>
+      <span class="count" id="count">0 boops</span>
+    </div>
   </div>
 </header>
 
 <style>
-.feat{padding-block:44px 8px}
-.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
-.f b{display:block;font-size:17px;margin-bottom:4px}
-.f span{color:var(--soft);font-size:15px}
-.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
-.f:nth-child(even) i{background:var(--acc2)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:40px max(5vw,18px) 14px;max-width:1240px;margin:auto}
+.shots img{flex:0 0 min(220px,58vw);display:block;width:min(220px,58vw);height:auto;border-radius:26px;box-shadow:0 10px 24px #2a4a1a26;scroll-snap-align:center}
 </style>
-<section class="wrap feat">
-  <h2>What's inside</h2>
-  <div class="grid"><div class="f"><i></i><b>Your turtle</b><span>Feed it, boop it, keep your streak, and watch it grow up from a baby.</span></div><div class="f"><i></i><b>Pair up</b><span>Send boops, good mornings and good nights, and turtle moments that pop up on their screen.</span></div><div class="f"><i></i><b>Letters and notes</b><span>Write open-when letters and daily notes that stay sealed until they open them.</span></div><div class="f"><i></i><b>Together</b><span>Your turtles cuddle when you are together, plus Phone-down dates, countdowns and an iMessage app.</span></div><div class="f"><i></i><b>Question of the day</b><span>A new couples question every day. Your answers stay hidden until you have both answered.</span></div><div class="f"><i></i><b>Couple streak</b><span>A shared streak that grows on every day you both open the app.</span></div><div class="f"><i></i><b>Snack menu</b><span>Pancakes, boba, sushi, broccoli and more. Your turtle has opinions about every one.</span></div><div class="f"><i></i><b>Here together</b><span>When you are both on the app at the same time, your partner's turtle peeks in to say hi.</span></div><div class="f"><i></i><b>Dynamic Island and widgets</b><span>Your turtle peeks out from the Dynamic Island and Lock Screen, and lives on your Home Screen in widgets.</span></div><div class="f"><i></i><b>Turtle wallpapers</b><span>Pick a pose and a background and save your turtle as a phone wallpaper.</span></div></div>
+<section class="shots" aria-label="Screenshots" tabindex="0">
+  <img src="shot1.jpg" width="590" height="1279" alt="Meet your clingy turtle: the home screen with your turtle and care buttons">
+  <img src="shot2.jpg" width="590" height="1279" loading="lazy" alt="Made for the two of you: pair up to send boops, moments and letters">
+  <img src="shot3.jpg" width="590" height="1279" loading="lazy" alt="Feed them and spoil them: eight turtle styles and 25 poses">
+  <img src="shot4.jpg" width="590" height="1279" loading="lazy" alt="Can't pick a date? Let the turtle decide">
+  <img src="shot5.jpg" width="590" height="1279" loading="lazy" alt="Rate every bite together in your shared food journal">
+  <img src="shot6.jpg" width="590" height="1279" loading="lazy" alt="Collect every pose in the turtle album">
 </section>
 
 <style>
-.sup{padding-block:30px 6px}
-.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.sup h2{font-size:26px}
-.sup p{margin:4px 0 0;color:var(--soft)}
-.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
-.mail{white-space:nowrap}
+.how{padding-block:44px 10px}
+.how h2,.feat h2{font-size:clamp(30px,4.4vw,42px);margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps div{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:22px}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;font-size:22px;margin-bottom:10px}
+.steps div:nth-child(2) b{background:var(--band)}
+.steps h3{font-size:23px;margin-bottom:4px}
+.steps p{color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.feat{padding-block:44px 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.f{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px}
+.f b{display:block;font-size:20px;line-height:1.2;margin-bottom:4px}
+.f span{color:var(--soft);font-size:17px}
+.f:nth-child(3n+2){border-color:#F3C6D6}
 </style>
-<section class="wrap sup" id="support">
-  <div class="box">
-    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
-    <a class="m" href="mailto:emanuel.botros24@gmail.com">Email support</a>
+<section class="wrap how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Hatch your turtle</h3><p>Name it, pick a style, and feed, boop and spoil it every day.</p></div>
+    <div><b>2</b><h3>Pair with your person</h3><p>Share a code to link your turtles. No email, no password, just the two of you.</p></div>
+    <div><b>3</b><h3>Love from anywhere</h3><p>Boops, letters and moments pop up on their screen, and your turtles cuddle when you're together.</p></div>
   </div>
 </section>
 
+<section class="wrap feat">
+  <h2>What's inside</h2>
+  <div class="grid"><div class="f"><b>Your turtle</b><span>Feed it, boop it, keep your streak, and watch it grow up from a baby.</span></div><div class="f"><b>Pair up</b><span>Send boops, good mornings and good nights, and turtle moments that pop up on their screen.</span></div><div class="f"><b>Letters and notes</b><span>Write open when letters and daily notes that stay sealed until they open them.</span></div><div class="f"><b>Together</b><span>Your turtles cuddle when you are together, plus Phone down dates, countdowns and an iMessage app.</span></div><div class="f"><b>Question of the day</b><span>A new couples question every day. Your answers stay hidden until you have both answered.</span></div><div class="f"><b>Couple streak</b><span>A shared streak that grows on every day you both open the app.</span></div><div class="f"><b>Snack menu</b><span>Pancakes, boba, sushi, broccoli and more. Your turtle has opinions about every one.</span></div><div class="f"><b>Here together</b><span>When you are both on the app at the same time, your partner's turtle peeks in to say hi.</span></div><div class="f"><b>Dynamic Island and widgets</b><span>Your turtle peeks out from the Dynamic Island and Lock Screen, and lives on your Home Screen in widgets.</span></div><div class="f"><b>Turtle wallpapers</b><span>Pick a pose and a background and save your turtle as a phone wallpaper.</span></div></div>
+</section>
+
 <style>
-.pol{padding-block:34px 40px}.pol>*{max-width:720px}
-.pol h2.t{font-size:clamp(30px,4.4vw,40px)}
-.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
-.pol h3{font-size:22px;margin:24px 0 6px}
-.pol p{margin:0}
+.sup{margin-top:50px;background:var(--pink);color:#fff}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:34px;margin-bottom:2px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:#fff;color:#8E2F52;text-decoration:none}
+.mail{overflow-wrap:anywhere}
+.pol{padding-block:44px 50px}.pol>*{max-width:720px}
+.pol h2.t{font-size:clamp(32px,4.6vw,44px)}
+.pol .date{color:var(--soft);font-size:16px;margin:4px 0 20px}
+.pol h3{font-size:23px;margin:26px 0 4px;color:var(--acc)}
+footer{background:var(--band);color:#fff;padding-block:22px}
+footer p{font-weight:700}footer a{color:#fff}
 </style>
-<main class="wrap pol">
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<main class="wrap pol" id="privacy">
   <h2 class="t">Privacy policy</h2>
   <p class="date">Last updated December 22, 2026</p>
   <p>SnuggleShell is made by Emanuel Botros. This policy explains what the app stores and why.</p>
@@ -102,10 +141,35 @@ a{color:var(--acc);font-weight:700}
   <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
 </main>
 
-<style>
-footer{background:var(--band);color:#fff;padding-block:22px}
-footer p{margin:0;font-weight:700}footer a{color:#fff}
-</style>
 <footer><div class="wrap"><p>SnuggleShell by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+
+<script>
+{
+  const btn = document.getElementById('turtle'), img = document.getElementById('timg');
+  const bubble = document.getElementById('bubble'), count = document.getElementById('count');
+  const pond = btn.parentElement;
+  const lines = ['Hehe! Again!', 'You booped me!!', 'I love you this much', 'More boops please', 'Okay you can stay forever', 'My shell is melting'];
+  let n = 0, back;
+  new Image().src = 'turtle_boop.png';
+  btn.addEventListener('click', (e) => {
+    n++;
+    count.textContent = n === 1 ? '1 boop' : `${n} boops`;
+    bubble.textContent = n === 10 ? 'Ten boops. We are basically married.' : lines[(n - 1) % lines.length];
+    img.src = 'turtle_boop.png';
+    btn.classList.remove('boop'); void btn.offsetWidth; btn.classList.add('boop');
+    clearTimeout(back); back = setTimeout(() => { img.src = 'turtle.png'; }, 1100);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const r = pond.getBoundingClientRect();
+    for (let i = 0; i < 3; i++) {
+      const h = document.createElement('span');
+      h.className = 'heart'; h.textContent = '♥'; h.setAttribute('aria-hidden', 'true');
+      h.style.left = ((e.clientX ? e.clientX - r.left : r.width / 2) + (i - 1) * 26) + 'px';
+      h.style.top = ((e.clientY ? e.clientY - r.top : r.height / 2) - 20) + 'px';
+      h.style.animationDelay = i * 90 + 'ms';
+      pond.appendChild(h); setTimeout(() => h.remove(), 1500);
+    }
+  });
+}
+</script>
 </body>
 </html>

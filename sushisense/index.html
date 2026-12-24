@@ -4,96 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SushiSense privacy and support</title>
-<meta name="description" content="Support and privacy policy for SushiSense, an iPhone app by Emanuel Botros.">
+<meta name="description" content="Support and privacy policy for SushiSense, a free sushi companion for iPhone by Emanuel Botros.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: friendly and plain, in the app's own colors.
-   IDEA: the app's App Store page, with the policy in its fine print.
-   PICTURE: the real app icon, large, floating over the app's color band with soft rings.
-   COLOUR and TYPE: SushiSense's own palette; Shrikhand for titles, Nunito for text.
-   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
-:root{color-scheme:light dark;--bg:light-dark(#FBF3E8,#160E0C);--ink:light-dark(#1C1412,#F5ECE4);--soft:light-dark(#6B5A52,#B9A79D);--card:light-dark(#FFFFFF,#221714);--line:light-dark(#EEDFCB,#352521);--acc:#C0392B;--acc2:#F0642C;--band:#C0392B}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* IDEA: a conveyor belt sushi counter. Plates ride past under the hero and you tap one
+   to learn what it is, the way the app's Dish Identifier works. Red lacquer and rice cream. */
+:root{color-scheme:light dark;--bg:light-dark(#FBF3E8,#160E0C);--ink:light-dark(#1C1412,#F5ECE4);--soft:light-dark(#6B5A52,#B9A79D);--card:light-dark(#FFFFFF,#221714);--line:light-dark(#EEDFCB,#352521);--acc:#C0392B;--acc2:#F0642C;--wood:#B9804A}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Shrikhand",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shrikhand",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
 a{color:var(--acc);font-weight:700}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
-.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
-.hero h1{font-size:clamp(40px,6vw,52px)}
-.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
-.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
-.btns .a1{background:#fff;color:#111}.btns .soon{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:14px;background:rgba(255,255,255,.18);font-weight:800;font-size:15px}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
-.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
-.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
-.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
-.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+.hero{background:var(--acc);color:#fff;background-image:repeating-radial-gradient(circle at 100% 0,#ffffff0d 0 18px,transparent 18px 36px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;padding-block:40px 34px}
+.back{display:inline-block;color:#ffffffc7;font-weight:700;text-decoration:none;font-size:15px;padding-block:8px;margin-bottom:14px}
+.hero h1{font-size:clamp(44px,7vw,68px)}
+.hero .tag{font-size:21px;font-weight:800;color:#FFE1C7;margin:6px 0 12px}
+.hero p.lead{color:#ffffffe0;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:800;font-size:15px}
+.btns .a1{background:#fff;color:#7A1F16}.btns .a2{border:2px solid #ffffffa6;color:#fff}
+.card{justify-self:center;width:min(340px,100%);background:#FBF3E8;color:#1C1412;border-radius:24px;padding:20px 22px;box-shadow:0 20px 40px #0004;display:grid;grid-template-columns:76px 1fr;gap:6px 16px;align-items:center}
+.card img{grid-row:span 2;width:76px;height:76px;border-radius:22.5%}
+.card small{display:block;color:#C0392B;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+.card h2{font-size:24px;color:#1C1412}
+.card p{grid-column:1/-1;color:#6B5A52;min-height:5.2em;margin-top:6px}
+
+.belt{position:relative;height:150px;background:linear-gradient(#8A5A30,#B9804A 18%,#B9804A 82%,#7A4C26);overflow:hidden;border-block:6px solid #5E3A1C}
+.belt::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#0000 0 58px,#0000001f 58px 60px);animation:slats 4s linear infinite}
+@keyframes slats{to{transform:translateX(60px)}}
+.track{position:absolute;top:13px;left:0;display:flex;width:max-content;animation:ride 38s linear infinite}
+.belt:hover .track,.belt:focus-within .track{animation-play-state:paused}
+@keyframes ride{to{transform:translateX(-50%)}}
+.plate{flex:none;margin-right:44px;width:124px;height:124px;border-radius:50%;border:0;padding:0;background:radial-gradient(circle,#fff 0 52%,#E8E3DA 53% 56%,var(--rim) 57% 70%,#fff 71%);box-shadow:0 6px 10px #0004;transition:transform .2s}
+.plate:hover,.plate:focus-visible{transform:translateY(-6px) scale(1.05)}
+.plate svg{width:76px;height:76px;display:block;margin:auto}
+.hint{text-align:center;color:var(--soft);font-weight:700;font-size:15px;padding-top:12px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:20px 30px}.card{justify-self:stretch;width:auto}}
 </style>
 <header class="hero">
   <div class="wrap">
     <div>
       <a class="back" href="../">All apps by Emanuel Botros</a>
       <h1>SushiSense</h1>
-      <div class="tag">Your ultimate sushi sidekick</div>
-      <p>A free sushi companion with no account needed. Scan a menu, identify a dish, rate your rolls and track every sushi night.</p>
+      <p class="tag">Your ultimate sushi sidekick</p>
+      <p class="lead">A free sushi companion with no account needed. Scan a menu, identify a dish, rate your rolls and track every sushi night.</p>
       <div class="btns"><a class="a1" href="https://apps.apple.com/app/id6775671107">View on the App Store</a><a class="a2" href="#support">Get support</a></div>
     </div>
-    <div class="stage"><img src="icon.png" alt="SushiSense app icon"></div>
+    <div class="card" aria-live="polite">
+      <img src="icon.png" width="256" height="256" alt="SushiSense app icon">
+      <small id="kicker">Dish identified</small>
+      <h2 id="dish">Tap a plate</h2>
+      <p id="about">Grab anything off the belt below and SushiSense will tell you what it is.</p>
+    </div>
   </div>
 </header>
+<div class="belt" aria-label="Sushi conveyor belt. Tap a plate to identify it."><div class="track" id="track"></div></div>
+<p class="hint">Hover to stop the belt. Tap a plate to identify it.</p>
 
 <style>
-.feat{padding-block:44px 8px}
-.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
-.f b{display:block;font-size:17px;margin-bottom:4px}
-.f span{color:var(--soft);font-size:15px}
-.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
-.f:nth-child(even) i{background:var(--acc2)}
+.how{padding-block:44px 10px}
+.how h2,.feat h2{font-size:clamp(28px,4vw,38px);margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps div{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:20px}
+.steps span{display:inline-block;font:400 15px "Shrikhand";color:#fff;background:var(--acc);border-radius:999px;padding:2px 12px;margin-bottom:10px}
+.steps h3{font-size:21px;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:16px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.feat{padding-block:40px 8px}
 </style>
-<section class="wrap feat">
-  <h2>What's inside</h2>
-  <div class="grid"><div class="f"><i></i><b>Menu Scanner</b><span>Point your camera at a menu and get picks that match your taste.</span></div><div class="f"><i></i><b>Dish Identifier</b><span>Snap a photo of a roll and find out what it is.</span></div><div class="f"><i></i><b>Rate and log</b><span>Rate rolls, log restaurants and keep a sushi counter.</span></div><div class="f"><i></i><b>Sushi Passport</b><span>Level up through ranks the more sushi you try, plus a dictionary and games.</span></div></div>
-</section>
-
-<style>
-.sup{padding-block:30px 6px}
-.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.sup h2{font-size:26px}
-.sup p{margin:4px 0 0;color:var(--soft)}
-.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
-.mail{white-space:nowrap}
-</style>
-<section class="wrap sup" id="support">
-  <div class="box">
-    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
-    <a class="m" href="mailto:emanuel.botros24@gmail.com">Email support</a>
+<section class="wrap how">
+  <h2>From the menu to your passport</h2>
+  <div class="steps">
+    <div><span>Scan</span><h3>Menu Scanner</h3><p>Point your camera at a menu and get picks that match your taste.</p></div>
+    <div><span>Snap</span><h3>Dish Identifier</h3><p>Not sure what just arrived? Snap a photo of the roll and find out what it is.</p></div>
+    <div><span>Rate</span><h3>Rate and log</h3><p>Rate rolls, log restaurants and keep a running sushi counter.</p></div>
+    <div><span>Level up</span><h3>Sushi Passport</h3><p>Climb the ranks the more sushi you try, plus a dictionary and games.</p></div>
   </div>
 </section>
 
 <style>
-.pol{padding-block:34px 40px}.pol>*{max-width:720px}
+.sup{margin-top:50px;background:#1C1412;color:#FBF3E8}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:30px;margin-bottom:4px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none}
+.mail{overflow-wrap:anywhere}
+.pol{padding-block:44px 50px}.pol>*{max-width:720px}
 .pol h2.t{font-size:clamp(30px,4.4vw,40px)}
-.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
-.pol h3{font-size:22px;margin:24px 0 6px}
-.pol p{margin:0}
+.pol .date{color:var(--soft);font-size:15px;margin:4px 0 20px}
+.pol h3{font-size:21px;margin:26px 0 6px;color:var(--acc)}
+footer{background:var(--acc);color:#fff;padding-block:22px}
+footer p{font-weight:700}footer a{color:#fff}
 </style>
-<main class="wrap pol">
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<main class="wrap pol" id="privacy">
   <h2 class="t">Privacy policy</h2>
   <p class="date">Last updated December 10, 2026</p>
   <p>SushiSense is made by Emanuel Botros. This policy explains what the app stores and why.</p>
@@ -102,10 +123,37 @@ a{color:var(--acc);font-weight:700}
   <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
 </main>
 
-<style>
-footer{background:var(--band);color:#fff;padding-block:22px}
-footer p{margin:0;font-weight:700}footer a{color:#fff}
-</style>
 <footer><div class="wrap"><p>SushiSense by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+
+<script>
+{
+  // Each dish: name, one line about it, plate rim colour and a small drawing
+  const nori = '#1E2A24', rice = '#FFFDF6';
+  const DISHES = [
+    { name: 'Salmon nigiri', about: 'A slice of raw salmon pressed over a small bed of seasoned rice. The classic first order.', rim: '#2F80ED',
+      art: `<ellipse cx="50" cy="62" rx="34" ry="16" fill="${rice}" stroke="#E4DCCB" stroke-width="2"/><path d="M14 52c8-16 64-16 72 0c-6 10-66 10-72 0z" fill="#FF8A5B"/><path d="M28 46l10 10M44 43l10 12M60 43l10 11" stroke="#FFD2BC" stroke-width="3" stroke-linecap="round"/>` },
+    { name: 'Tuna maki', about: 'Tuna rolled in rice and wrapped in nori, then sliced into small rounds.', rim: '#C0392B',
+      art: `<circle cx="50" cy="50" r="34" fill="${nori}"/><circle cx="50" cy="50" r="28" fill="${rice}"/><circle cx="50" cy="50" r="12" fill="#D6334A"/>` },
+    { name: 'Tamago', about: 'A sweet, fluffy layered omelette on rice, often tied on with a thin band of nori.', rim: '#F2C14E',
+      art: `<ellipse cx="50" cy="64" rx="34" ry="15" fill="${rice}" stroke="#E4DCCB" stroke-width="2"/><rect x="16" y="36" width="68" height="24" rx="8" fill="#FFD84D"/><path d="M18 46h64" stroke="#F2B630" stroke-width="2"/><rect x="43" y="34" width="14" height="40" rx="3" fill="${nori}"/>` },
+    { name: 'California roll', about: 'An inside out roll with crab, avocado and cucumber, with the rice on the outside.', rim: '#27AE60',
+      art: `<circle cx="50" cy="50" r="34" fill="${rice}" stroke="#E4DCCB" stroke-width="2"/><circle cx="50" cy="50" r="22" fill="${nori}"/><circle cx="43" cy="45" r="8" fill="#FF8C7A"/><circle cx="58" cy="47" r="7" fill="#9BCB5B"/><circle cx="49" cy="58" r="6" fill="#CDE7B0"/><g fill="#F2F2F2"><circle cx="30" cy="30" r="1.6"/><circle cx="70" cy="28" r="1.6"/><circle cx="74" cy="66" r="1.6"/><circle cx="26" cy="66" r="1.6"/></g>` },
+    { name: 'Ebi nigiri', about: 'Cooked shrimp butterflied over rice. A great pick if you are new to sushi.', rim: '#9B51E0',
+      art: `<ellipse cx="50" cy="64" rx="34" ry="15" fill="${rice}" stroke="#E4DCCB" stroke-width="2"/><path d="M14 54c6-20 66-20 72 0c-8 8-64 8-72 0z" fill="#FFB38A"/><path d="M26 44v14M38 40v18M50 39v19M62 40v18M74 44v14" stroke="#F06A3C" stroke-width="3"/><path d="M84 52l10-8v18z" fill="#F06A3C"/>` },
+    { name: 'Edamame', about: 'Young soybeans steamed in the pod and salted. Squeeze the beans straight out.', rim: '#F0642C',
+      art: `<path d="M22 64c-6-14 4-30 20-28c12 2 16 14 30 12c10-2 14 8 6 16c-10 10-50 14-56 0z" fill="#7DBA4A"/><circle cx="38" cy="52" r="7" fill="#A6D86E"/><circle cx="52" cy="55" r="7" fill="#A6D86E"/><circle cx="66" cy="57" r="6" fill="#A6D86E"/>` },
+  ];
+  const track = document.getElementById('track');
+  const plate = (d, i, copy) => `<button class="plate" style="--rim:${d.rim}" data-i="${i}" ${copy ? 'tabindex="-1" aria-hidden="true"' : `aria-label="${d.name}"`}><svg viewBox="0 0 100 100" aria-hidden="true">${d.art}</svg></button>`;
+  // Two copies so the belt loops without a gap
+  track.innerHTML = DISHES.map((d, i) => plate(d, i, false)).join('') + DISHES.map((d, i) => plate(d, i, true)).join('');
+  track.addEventListener('click', (e) => {
+    const b = e.target.closest('.plate'); if (!b) return;
+    const d = DISHES[b.dataset.i];
+    document.getElementById('dish').textContent = d.name;
+    document.getElementById('about').textContent = d.about;
+  });
+}
+</script>
 </body>
 </html>

@@ -4,100 +4,131 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FocusForge privacy and support</title>
-<meta name="description" content="Support and privacy policy for FocusForge: Pomodoro Pixels, an iPhone app by Emanuel Botros.">
+<meta name="description" content="Support and privacy policy for FocusForge: Pomodoro Pixels, a focus timer for iPhone by Emanuel Botros.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm and plain, in the app's own navy and crimson.
-   IDEA: the app's App Store page, with the policy in its fine print.
-   PICTURE: the real app icon, large, floating over the navy band with soft rings.
-   COLOUR and TYPE: FocusForge's own palette; Shrikhand for titles, Nunito for text.
-   LAYOUT: hero band (title, tagline, buttons, icon), features grid, support card, policy, footer. */
-:root{color-scheme:light dark;--bg:light-dark(#F6F2E2,#001824);--ink:light-dark(#001824,#EDE8D0);--soft:light-dark(#4B6070,#9FB2BD);--card:light-dark(#FFFFFF,#00263A);--line:light-dark(#E2DCC2,#0B3B55);--acc:#C1121F;--acc2:#E04050;--band:#003049}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* IDEA: the page is a focus session. The hero forges a pixel landscape tile by tile while a
+   sped up timer runs, exactly like the app. Navy night, cream paper, one red forge accent. */
+:root{color-scheme:light dark;--bg:light-dark(#F6F2E2,#001824);--ink:light-dark(#001824,#EDE8D0);--soft:light-dark(#4B6070,#9FB2BD);--card:light-dark(#FFFFFF,#00263A);--line:light-dark(#E2DCC2,#0B3B55);--acc:#C1121F;--band:#003049}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Shrikhand",system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Silkscreen",monospace;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
 a{color:var(--acc);font-weight:700}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible,button:focus-visible{outline:3px solid #FDF0D5;outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:var(--band);color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding-block:54px}
-.back{display:inline-block;color:rgba(255,255,255,.75);font-weight:700;text-decoration:none;font-size:14px;margin-bottom:18px}
-.hero h1{font-size:clamp(40px,6vw,52px)}
-.hero .tag{font-size:19px;font-weight:800;margin:10px 0 6px;color:#fff}
-.hero p{color:rgba(255,255,255,.82);max-width:46ch;margin:0 0 24px}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
-.btns .a1{background:#fff;color:#111}.btns .a2{border:2px solid rgba(255,255,255,.6);color:#fff}
-.stage{position:relative;justify-self:center;width:min(300px,80%);aspect-ratio:1}
-.stage::before,.stage::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
-.stage::after{inset:-32%;border-color:rgba(255,255,255,.1)}
-.stage img{position:relative;width:100%;height:100%;border-radius:22.5%;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 50px}.stage{order:-1;width:150px;justify-self:start;margin:8px 0 10px 20px}}
+.hero{background:var(--band);color:#FDF0D5}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:40px 56px}
+.back{display:inline-block;color:#FDF0D5b3;font-weight:700;text-decoration:none;font-size:15px;padding-block:8px;margin-bottom:16px}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.id img{width:72px;height:72px;border-radius:22.5%;box-shadow:0 10px 24px #0007}
+.hero h1{font-size:clamp(34px,5.4vw,54px)}
+.hero .tag{font:400 18px "Silkscreen";color:#FF6B6B;margin-bottom:12px}
+.hero p.lead{color:#FDF0D5d9;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;text-decoration:none;font-weight:800;font-size:15px;border:2px solid #FDF0D5aa;color:#FDF0D5;box-shadow:4px 4px 0 #0008}
+.btns a:first-child{background:var(--acc);border-color:var(--acc);color:#fff}
+
+.forge{background:#00131D;padding:14px;box-shadow:8px 8px 0 #0009;border:3px solid #FDF0D5}
+.forge canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#001824;touch-action:none}
+.hud{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px}
+.time{font:400 30px "Silkscreen";color:#fff;font-variant-numeric:tabular-nums}
+.hud small{color:#9FB2BD;font-weight:700}
+.hud button{min-height:44px;padding:0 16px;background:var(--acc);color:#fff;border:0;font:400 15px "Silkscreen";box-shadow:3px 3px 0 #000}
+.done{color:#FFD166;font:400 15px "Silkscreen"}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:26px;padding-block:20px 44px}}
 </style>
 <header class="hero">
   <div class="wrap">
     <div>
       <a class="back" href="../">All apps by Emanuel Botros</a>
-      <h1>FocusForge</h1>
-      <div class="tag">Pomodoro Pixels</div>
-      <p>A focus timer that reveals a pixel art landscape as you work. Every minute you stay on task, a new piece of the world appears. All 57 scenes are free.</p>
-      <div class="btns"><a class="a2" href="#support">Get support</a><a class="a2" href="#privacy">Privacy policy</a></div>
+      <div class="id"><img src="icon.png" width="512" height="512" alt="FocusForge app icon"><h1>FocusForge</h1></div>
+      <p class="tag">Pomodoro Pixels</p>
+      <p class="lead">A focus timer that reveals a pixel art landscape as you work. Every minute you stay on task, a new piece of the world appears. All 57 scenes are free.</p>
+      <div class="btns"><a href="#support">Get support</a><a href="#privacy">Privacy policy</a></div>
     </div>
-    <div class="stage"><img src="icon.png" alt="FocusForge app icon"></div>
+    <div class="forge" aria-label="Try it: a sped up focus session forging a pixel landscape">
+      <canvas id="scene" width="160" height="90" aria-hidden="true"></canvas>
+      <div class="hud">
+        <div><span class="time" id="time">25:00</span><br><small id="state" aria-live="polite">One second here is one minute in the app</small></div>
+        <button id="go">Forge again</button>
+      </div>
+    </div>
   </div>
 </header>
 
 <style>
-.feat{padding-block:44px 8px}
-.feat h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-.f{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
-.f b{display:block;font-size:17px;margin-bottom:4px}
-.f span{color:var(--soft);font-size:15px}
-.f i{display:block;width:34px;height:6px;border-radius:3px;background:var(--acc);margin-bottom:12px}
-.f:nth-child(even) i{background:var(--acc2)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:40px max(5vw,18px) 14px;max-width:1240px;margin:auto}
+.shots figure{flex:0 0 min(220px,60vw);margin:0;scroll-snap-align:center}
+.shots figure.wide{flex-basis:min(560px,86vw)}
+.shots img{display:block;width:100%;height:auto;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--line)}
+.shots figcaption{color:var(--soft);margin-top:10px;text-align:center;font-weight:700;line-height:1.3}
 </style>
+<section class="shots" aria-label="Screenshots" tabindex="0">
+  <figure><img src="shot1.jpg" width="590" height="1283" alt="FocusForge home screen with focus modes and stats"><figcaption>Pick your focus mode</figcaption></figure>
+  <figure class="wide"><img src="shot_wide.jpg" width="1280" height="589" loading="lazy" alt="A pixel Taj Mahal halfway revealed during a focus session"><figcaption>The world appears while you work</figcaption></figure>
+  <figure><img src="shot2.jpg" width="590" height="1283" loading="lazy" alt="Choosing a pixel scene before starting"><figcaption>Choose a scene or shuffle</figcaption></figure>
+  <figure><img src="shot3.jpg" width="590" height="1283" loading="lazy" alt="Stats screen with minutes forged and streaks"><figcaption>Watch your stats grow</figcaption></figure>
+  <figure><img src="shot4.jpg" width="590" height="1283" loading="lazy" alt="The daily challenge screen"><figcaption>Take on the daily challenge</figcaption></figure>
+</section>
+
+<style>
+.how{padding-block:44px 10px}
+.how h2,.feat h2{font-size:clamp(24px,3.6vw,34px);margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps div{background:var(--card);border:3px solid var(--ink);padding:20px;box-shadow:5px 5px 0 var(--line)}
+.steps small{font:400 14px "Silkscreen";color:var(--acc)}
+.steps h3{font-size:19px;margin:6px 0}
+.steps p{color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.feat{padding-block:44px 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
+.f b{display:block;font-size:18px;margin-bottom:4px}
+.f span{color:var(--soft)}
+.f i{display:block;width:24px;height:24px;background:var(--acc);margin-bottom:10px;box-shadow:6px 6px 0 var(--line)}
+</style>
+<section class="wrap how">
+  <h2>How a session works</h2>
+  <div class="steps">
+    <div><small>Step 1</small><h3>Set the timer</h3><p>Pick a preset or a custom length, then choose a scene or shuffle for a surprise.</p></div>
+    <div><small>Step 2</small><h3>Stay on task</h3><p>The picture reveals tile by tile while you focus, and finishes the moment your timer ends.</p></div>
+    <div><small>Step 3</small><h3>Keep the world</h3><p>Every finished scene joins your collection, along with coins, streaks and your world level.</p></div>
+  </div>
+</section>
+
 <section class="wrap feat">
   <h2>What's inside</h2>
-  <div class="grid">
-    <div class="f"><i></i><b>Focus timer</b><span>Pick a preset or a custom length. The picture reveals tile by tile and finishes when your timer ends.</span></div>
-    <div class="f"><i></i><b>57 pixel scenes</b><span>All free from day one. Choose one or shuffle for a surprise.</span></div>
-    <div class="f"><i></i><b>Habits, tasks and streaks</b><span>Build daily habits, keep a task list and tag your sessions.</span></div>
-    <div class="f"><i></i><b>Friends and challenges</b><span>Add friends, run weekly challenges, try the daily challenge and forge together in rooms.</span></div>
-  </div>
+  <div class="grid"><div class="f"><i></i><b>Focus timer</b><span>Pick a preset or a custom length. The picture reveals tile by tile and finishes when your timer ends.</span></div><div class="f"><i></i><b>57 pixel scenes</b><span>All free from day one. Choose one or shuffle for a surprise.</span></div><div class="f"><i></i><b>Habits, tasks and streaks</b><span>Build daily habits, keep a task list and tag your sessions.</span></div><div class="f"><i></i><b>Friends and challenges</b><span>Add friends, run weekly challenges, try the daily challenge and forge together in rooms.</span></div></div>
 </section>
 
 <style>
-.sup{padding-block:30px 6px}
-.sup .box{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--acc);border-radius:20px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.sup h2{font-size:26px}
-.sup p{margin:4px 0 0;color:var(--soft)}
-.sup a.m{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none}
-.mail{white-space:nowrap}
+.sup{margin-top:50px;background:var(--band);color:#FDF0D5}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:26px;margin-bottom:6px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--acc);color:#fff;text-decoration:none;box-shadow:4px 4px 0 #0008}
+.mail{overflow-wrap:anywhere}
+.pol{padding-block:44px 50px}.pol>*{max-width:720px}
+.pol h2.t{font-size:clamp(26px,4vw,36px)}
+.pol .date{color:var(--soft);font-size:15px;margin:6px 0 20px}
+.pol h3{font-size:18px;margin:26px 0 6px;color:var(--acc)}
+footer{border-top:3px solid var(--ink);padding-block:22px}
+footer p{font-weight:700}
 </style>
-<section class="wrap sup" id="support">
-  <div class="box">
-    <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
-    <a class="m" href="mailto:emanuel.botros24@gmail.com">Email support</a>
-  </div>
-</section>
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
 
-<style>
-.pol{padding-block:34px 40px}.pol>*{max-width:720px}
-.pol h2.t{font-size:clamp(30px,4.4vw,40px)}
-.pol .date{color:var(--soft);font-size:14px;margin:4px 0 20px}
-.pol h3{font-size:22px;margin:24px 0 6px}
-.pol p{margin:0}
-</style>
 <main class="wrap pol" id="privacy">
   <h2 class="t">Privacy policy</h2>
   <p class="date">Last updated December 11, 2026</p>
@@ -131,10 +162,62 @@ a{color:var(--acc);font-weight:700}
   <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
 </main>
 
-<style>
-footer{background:var(--band);color:#fff;padding-block:22px}
-footer p{margin:0;font-weight:700}footer a{color:#fff}
-</style>
 <footer><div class="wrap"><p>FocusForge by Emanuel Botros · <a href="../">All apps</a></p></div></footer>
+
+<script>
+{
+  // Paint a small pixel landscape once, then reveal it in tiles like a focus session
+  const W = 160, H = 90, T = 10; // canvas pixels, tile size
+  const cv = document.getElementById('scene'), cx = cv.getContext('2d');
+  const art = document.createElement('canvas'); art.width = W; art.height = H;
+  const a = art.getContext('2d');
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const sky = ['#1B1F4B', '#2B2F6B', '#47407F', '#6E4C8C', '#A85A8A', '#E07A7A', '#F7A86B'];
+  sky.forEach((c, i) => { a.fillStyle = c; a.fillRect(0, i * 7, W, 7); });
+  a.fillStyle = '#FFE9A8'; a.fillRect(112, 30, 12, 12); a.fillRect(110, 32, 16, 8); a.fillRect(114, 28, 8, 16);
+  for (let i = 0; i < 26; i++) { a.fillStyle = '#FFFFFF' + (rnd() > .5 ? 'cc' : '77'); a.fillRect(rnd() * W | 0, rnd() * 26 | 0, 1, 1); }
+  const ridge = (base, amp, color, step) => {
+    a.fillStyle = color; let y = base;
+    for (let x = 0; x < W; x += step) { y += (rnd() - .5) * amp; y = Math.max(base - amp * 2, Math.min(base + amp, y)); a.fillRect(x, y | 0, step, H); }
+  };
+  ridge(50, 6, '#3A3466', 4); ridge(58, 5, '#2C3A5E', 3); ridge(64, 4, '#1F4B4F', 2);
+  a.fillStyle = '#16323A'; a.fillRect(0, 70, W, 20);
+  for (let y = 72; y < 90; y += 3) { a.fillStyle = y % 2 ? '#23506A' : '#1C4257'; a.fillRect((rnd() * 40) | 0, y, 30 + (rnd() * 60 | 0), 1); }
+  a.fillStyle = '#F7A86B55'; a.fillRect(110, 72, 18, 1); a.fillRect(113, 76, 12, 1); a.fillRect(115, 80, 8, 1);
+  const tree = (x, h) => { a.fillStyle = '#0E2A24'; for (let i = 0; i < h; i++) { const w = Math.max(1, ((h - i) / 2.2) | 0); a.fillRect(x - w, 70 - i, w * 2 + 1, 1); } a.fillStyle = '#3B2414'; a.fillRect(x, 70, 1, 3); };
+  [[6, 18], [14, 13], [22, 20], [31, 12], [140, 16], [149, 21], [156, 14]].forEach(([x, h]) => tree(x, h));
+
+  const tiles = []; for (let y = 0; y < H; y += T) for (let x = 0; x < W; x += T) tiles.push([x, y]);
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let order, shown, start, raf;
+  const draw = () => {
+    cx.fillStyle = '#001824'; cx.fillRect(0, 0, W, H);
+    cx.strokeStyle = '#0B3B55'; cx.lineWidth = 1;
+    for (let x = 0; x <= W; x += T) { cx.beginPath(); cx.moveTo(x + .5, 0); cx.lineTo(x + .5, H); cx.stroke(); }
+    for (let y = 0; y <= H; y += T) { cx.beginPath(); cx.moveTo(0, y + .5); cx.lineTo(W, y + .5); cx.stroke(); }
+    shown.forEach((i) => { const [x, y] = tiles[i]; cx.drawImage(art, x, y, T, T, x, y, T, T); });
+  };
+  const fmt = (m) => `${String(Math.floor(m)).padStart(2, '0')}:${String(Math.floor((m % 1) * 60)).padStart(2, '0')}`;
+  const tick = (now) => {
+    const t = Math.min(1, (now - start) / 25000);
+    const want = Math.floor(t * tiles.length);
+    for (const i of order) { if (shown.size >= want) break; shown.add(i); }
+    draw();
+    document.getElementById('time').textContent = fmt(25 * (1 - t));
+    if (t < 1) raf = requestAnimationFrame(tick);
+    else document.getElementById('state').innerHTML = '<span class="done">World forged! +1 focus coin</span>';
+  };
+  const run = () => {
+    cancelAnimationFrame(raf);
+    order = tiles.map((_, i) => i).sort(() => Math.random() - .5);
+    shown = new Set();
+    document.getElementById('state').textContent = 'One second here is one minute in the app';
+    if (still) { shown = new Set(order); draw(); document.getElementById('time').textContent = '00:00'; return; }
+    start = performance.now(); raf = requestAnimationFrame(tick);
+  };
+  document.getElementById('go').onclick = run;
+  run();
+}
+</script>
 </body>
 </html>
