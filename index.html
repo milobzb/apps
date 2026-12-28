@@ -33,7 +33,7 @@ a:focus-visible{outline:3px solid #ffb257;outline-offset:3px}
 .stats{display:flex;gap:30px;flex-wrap:wrap;padding-bottom:56px}
 .stats b{display:block;font-size:36px;font-stretch:118%;font-weight:850;line-height:1}
 .stats span{color:#8f94ab;font-size:14px}
-.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/11.6;border-radius:44px 44px 0 0;padding:14px 14px 0;background:#2a2e44;box-shadow:0 0 0 2px #3b4160,0 30px 80px #0008;margin-top:10px}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/13.6;border-radius:44px 44px 0 0;padding:14px 14px 0;background:#2a2e44;box-shadow:0 0 0 2px #3b4160,0 30px 80px #0008;margin-top:10px}
 .screen{height:100%;border-radius:32px 32px 0 0;background:radial-gradient(120% 90% at 20% 0%,#ff9a6b 0%,#f05d8a 35%,#6b4ce6 75%,#2b2a8f 100%);padding:40px 18px 0;display:grid;grid-template-columns:repeat(3,1fr);align-content:start;gap:18px 14px;position:relative}
 .screen::before{content:"";position:absolute;top:12px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:12px;background:#0b0c14}
 .clock{grid-column:1/-1;text-align:center;margin:4px 0 2px;text-shadow:0 2px 8px #0003}
@@ -44,14 +44,14 @@ a:focus-visible{outline:3px solid #ffb257;outline-offset:3px}
 .cell:hover img,.cell:focus-visible img{transform:translateY(-4px) rotate(-4deg) scale(1.06)}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .hint{font-size:13px;color:#8f94ab;margin-top:-40px;padding-bottom:40px}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:40px}.stats{padding-bottom:20px}.hint{display:none}.phone{width:min(290px,88%);aspect-ratio:9/12.2}.screen{gap:18px 10px;padding-inline:14px}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:40px}.stats{padding-bottom:20px}.hint{display:none}.phone{width:min(290px,88%);aspect-ratio:9/14.2}.screen{gap:18px 10px;padding-inline:14px}}
 </style>
 <header class="hero">
   <div class="wrap">
     <div>
       <h1>Apps by <em>Emanuel Botros</em></h1>
       <p class="lead">Small, fun iPhone apps, designed and built solo in Orlando. Tap any app to see what it does, get support or read its privacy policy.</p>
-      <div class="stats"><div><b>6</b><span>apps</span></div><div><b>3</b><span>on the App Store</span></div><div><b>1</b><span>developer</span></div></div>
+      <div class="stats"><div><b>7</b><span>apps</span></div><div><b>3</b><span>on the App Store</span></div><div><b>1</b><span>developer</span></div></div>
     </div>
     <nav class="phone" aria-label="Jump to an app"><div class="screen" id="screen">
       <div class="clock" aria-hidden="true"><b>9:41</b><span id="day">Today</span></div>
@@ -61,6 +61,7 @@ a:focus-visible{outline:3px solid #ffb257;outline-offset:3px}
       <a class="cell" style="--i:3" href="#poisonedplate"><img src="poisonedplate/icon.png?v=3" alt="">PoisonedPlate</a>
       <a class="cell" style="--i:4" href="#snuggleshell"><img src="snuggleshell/icon.png" alt="">SnuggleShell</a>
       <a class="cell" style="--i:5" href="#focusforge"><img src="focusforge/icon.png" alt="">FocusForge</a>
+      <a class="cell" style="--i:6" href="#saintseeker"><img src="saintseeker/icon.png" alt="">Saint Seeker</a>
     </div></nav>
   </div>
 </header>
@@ -97,6 +98,7 @@ a:focus-visible{outline:3px solid #ffb257;outline-offset:3px}
 #focusforge{--c:#003049;--pat:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/16px 16px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/16px 16px}
 #snuggleshell .go .store{background:#14290c;color:#fff}
 #focusforge h3{font-family:monospace;letter-spacing:-.02em}
+#saintseeker{--c:#1c1a48;--pat:linear-gradient(#0e102c 0 30%,transparent 30%),radial-gradient(circle at 78% 92%,#ffb24a66 0,#6e3a5e55 26%,transparent 55%)}
 </style>
 <main>
   <section class="wrap shelf">
@@ -137,6 +139,15 @@ a:focus-visible{outline:3px solid #ffb257;outline-offset:3px}
     <h2>Coming soon</h2>
     <p class="sub">Being built and tested right now.</p>
     <div class="tiles">
+      <article class="tile" id="saintseeker">
+        <a class="cover" href="saintseeker/" aria-label="Saint Seeker: support and privacy"></a>
+        <img class="ic" src="saintseeker/icon.png" width="256" height="256" alt="">
+        <span class="badge">Coming soon</span>
+        <h3>Saint Seeker</h3>
+        <p class="tagline">Walk with the saints to Christ</p>
+        <p class="blurb">A cozy pixel pilgrimage through the early Church. Fourteen holy places, 59 saints and a monastery of your own.</p>
+        <div class="go"><a class="page" href="saintseeker/">See the game</a></div>
+      </article>
       <article class="tile" id="poisonedplate">
         <a class="cover" href="poisonedplate/" aria-label="PoisonedPlate: support and privacy"></a>
         <img class="ic" src="poisonedplate/icon.png?v=3" width="256" height="256" alt="">

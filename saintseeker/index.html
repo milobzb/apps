@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saint Seeker privacy and support</title>
+<meta name="description" content="Support and privacy policy for Saint Seeker, a pixel art pilgrimage game for iPhone by Emanuel Botros.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+/* IDEA: the page is the icon's night: a dark sky over a lit church door, with the warm doorway light as the accent.
+   Old book type like the game's menus, over the pixel night sky of the title screen. */
+:root{color-scheme:dark;--bg:#0e102c;--sky:#2c2256;--ink:#f6f0dc;--soft:#c9bfa4;--line:#2e2a52;--gold:#f0c85a;--door:#ffb24a;--stone:#d6c4a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 "IM Fell English",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"IM Fell English SC",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--door)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:linear-gradient(#0e102c 0 30%,#1c1a48 30% 52%,#2c2256 52% 70%,#4a2c5e 70% 86%,#6e3a5e 86%);overflow:hidden}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#fff6dc 1.5px,transparent 2px),radial-gradient(#bdb4dc 1px,transparent 1.5px);background-size:97px 83px,61px 53px;background-position:12px 9px,40px 30px;opacity:.7;-webkit-mask:linear-gradient(#000 0 55%,transparent 80%);mask:linear-gradient(#000 0 55%,transparent 80%);animation:tw 4s steps(2) infinite}
+@keyframes tw{50%{opacity:.45}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px;align-items:center;padding-block:40px 64px}
+.back{display:inline-block;color:var(--ink);text-decoration:none;margin-bottom:24px;padding-block:8px}
+.hero h1{font-size:clamp(46px,8vw,76px);color:var(--ink);text-shadow:4px 4px 0 #000a}
+.hero .tag{font-size:25px;font-style:italic;color:var(--gold);margin:16px 0 10px}
+.hero p{max-width:40ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:3px solid var(--stone);text-decoration:none;color:var(--ink);background:#0e102ccc;box-shadow:4px 4px 0 #000a}
+.btns a:hover{background:var(--door);color:#2a1408;border-color:var(--door)}
+.stage{justify-self:center;width:min(300px,78%)}
+.stage img{display:block;width:100%;height:auto;border-radius:22.5%;image-rendering:pixelated;box-shadow:0 0 0 4px #000,0 0 80px #ffb24a55}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:22px;padding-block:22px 48px}.stage{order:-1;width:132px;justify-self:start}.back{margin-bottom:8px}}
+</style>
+<header class="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <a class="back" href="../">All apps by Emanuel Botros</a>
+      <h1>Saint Seeker</h1>
+      <p class="tag">Walk with the saints to Christ</p>
+      <p>Walk the roads of the early Church and meet the saints whose lives point to Christ. Cross the deserts of Egypt, the rock churches of Ethiopia and the mountains of Armenia, on to Rome, Constantinople and Nicaea, and find 59 saints along the way.</p>
+      <div class="btns"><a href="#support">Get support</a><a href="#privacy">Privacy policy</a></div>
+    </div>
+    <div class="stage"><img src="icon.png" width="512" height="512" alt="Saint Seeker app icon: a pilgrim walking up to a glowing church door at night"></div>
+  </div>
+</header>
+
+<style>
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:36px max(5vw,18px) 14px;max-width:1240px;margin:auto}
+.shots figure{flex:0 0 min(232px,62vw);margin:0;scroll-snap-align:center}
+.shots img{display:block;width:100%;height:auto;border:3px solid #000;box-shadow:0 0 0 3px var(--line)}
+.shots figcaption{color:var(--soft);margin-top:10px;text-align:center;line-height:1.3}
+</style>
+<section class="shots" aria-label="Screenshots" tabindex="0">
+  <figure><img src="shot1.jpg" width="590" height="1280" alt="The pilgrim walking through Lalibela among monks, pilgrims and sheep"><figcaption>Fourteen holy places</figcaption></figure>
+  <figure><img src="shot2.jpg" width="590" height="1280" loading="lazy" alt="Father Makari, an elder monk, talking with the pilgrim by the well"><figcaption>Meet the people of each place</figcaption></figure>
+  <figure><img src="shot3.jpg" width="590" height="1280" loading="lazy" alt="The saint card of St. Nicholas with his icon and story"><figcaption>Find 59 saints</figcaption></figure>
+  <figure><img src="shot4.jpg" width="590" height="1280" loading="lazy" alt="A story scene of young Lalibela and the bees"><figcaption>Their stories come to life</figcaption></figure>
+  <figure><img src="shot5.jpg" width="590" height="1280" loading="lazy" alt="A little game matching the signs of the first Christians"><figcaption>Dozens of little games</figcaption></figure>
+  <figure><img src="shot6.jpg" width="590" height="1280" loading="lazy" alt="The pilgrim map of Egypt, Ethiopia and the East"><figcaption>Travel the ancient world</figcaption></figure>
+</section>
+
+<style>
+.how{padding-block:44px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.how h2{grid-column:1/-1;font-size:clamp(32px,4.6vw,42px)}
+.how h3{font-size:25px;color:var(--gold);margin-bottom:8px}
+.how p{color:var(--soft)}
+@media(max-width:640px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap how">
+  <h2>How it plays</h2>
+  <div><h3>Walk and explore</h3><p>Fourteen places, each built to look like the real one: monasteries, cave churches, catacombs, basilicas and city streets.</p></div>
+  <div><h3>Help the people</h3><p>Monks, bakers, fishermen and pilgrims send you on quests, from lighting lamps to finding lost things.</p></div>
+  <div><h3>Meet the saints</h3><p>Every saint has a short story scene and a card with their life, a quote and a real icon from the churches.</p></div>
+  <div><h3>Build your monastery</h3><p>Bake bread, light candles, earn loaves and build a monastery of your own, piece by piece.</p></div>
+</section>
+
+<style>
+.sup{background:#5a2a20;margin-top:44px;border-block:4px solid #000}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:32px;margin-bottom:10px}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--gold);color:#2a1408;text-decoration:none;box-shadow:4px 4px 0 #000}
+.mail{overflow-wrap:anywhere}
+</style>
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Questions, bugs or ideas? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<style>
+.pol{padding-block:44px 50px}.pol>*{max-width:680px}
+.pol h2{font-size:clamp(32px,4.6vw,42px)}
+.pol .date{color:var(--soft);margin:10px 0 20px}
+.pol h3{font-size:24px;color:var(--gold);margin:28px 0 8px}
+</style>
+<main class="wrap pol" id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="date">Last updated December 28, 2026</p>
+  <p>Saint Seeker is made by Emanuel Botros. The short version: the game does not collect any data about you.</p>
+  <h3>What stays on your phone</h3>
+  <p>Your progress, saints found, chosen pilgrim, loaves, monastery, game levels and settings are saved on your phone with the app's local storage. They are never sent to me or to anyone else.</p>
+  <h3>No accounts, no tracking</h3>
+  <p>There is no sign in, no ads, no analytics, no in app purchases and no third party services. The game works without an internet connection.</p>
+  <h3>Permissions</h3>
+  <p>Saint Seeker does not ask for your camera, photos, microphone, contacts, location or notifications.</p>
+  <h3>Deleting your data</h3>
+  <p>In the game, open Settings and tap Reset progress twice. Deleting the app also removes everything it saved.</p>
+  <h3>Children</h3>
+  <p>The game does not collect information from anyone, including children. It is a gentle game for all ages. Some saint stories tell, without any graphic detail, that the saint was imprisoned or gave their life for their faith.</p>
+  <h3>Saint icons</h3>
+  <p>The real icons in the game are public domain works and freely licensed photos, mostly from Wikimedia Commons, used with permission and credited in the game's Settings.</p>
+  <h3>If you email me</h3>
+  <p>I use your email address only to answer you.</p>
+  <h3>Changes and contact</h3>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
+</main>
+
+<style>footer{border-top:3px solid var(--line);padding-block:22px}</style>
+<footer><div class="wrap"><p>Saint Seeker by Emanuel Botros. <a href="../">All apps</a></p></div></footer>
+</body>
+</html>
