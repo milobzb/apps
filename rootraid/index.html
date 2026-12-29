@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RootRaid privacy and support</title>
+<meta name="description" content="Support and privacy policy for RootRaid, a pixel art heist game for iPhone where you learn real Linux and SQL by typing real commands. By Emanuel Botros.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+/* IDEA: the page is the game's field terminal at night: rainy indigo, terminal mint, alarm red, badge gold.
+   Silkscreen for titles like the game's signs, VT323 for everything you'd read on a terminal. */
+:root{color-scheme:dark;--bg:#0d0f1c;--panel:#151a2e;--edge:#2a3152;--ink:#e6e9f5;--soft:#a3abcc;--mint:#7cffb2;--red:#ff5a6a;--gold:#ffd36b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:24px/1.25 VT323,ui-monospace,monospace;overflow-x:clip}
+h1,h2,h3{font-family:Silkscreen,ui-monospace,monospace;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--mint)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(#0a0c18,#151a2e 75%,#1b2140)}
+.rain{position:absolute;inset:-40px 0 0;background-image:repeating-linear-gradient(105deg,transparent 0 22px,#2a315266 22px 23px);animation:rain .8s linear infinite;-webkit-mask:linear-gradient(#000,transparent 85%);mask:linear-gradient(#000,transparent 85%)}
+@keyframes rain{to{transform:translate(-10px,40px)}}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 3px,#0003 3px 4px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px;align-items:center;padding-block:36px 64px}
+.back{display:inline-block;color:var(--soft);text-decoration:none;margin-bottom:22px;padding-block:8px}
+.back:hover{color:var(--mint)}
+.hero h1{font-size:clamp(46px,8.4vw,82px);color:var(--mint);text-shadow:0 0 24px #7cffb255,4px 4px 0 #000}
+.hero .tag{font-size:32px;color:var(--gold);margin:16px 0 12px}
+.hero .tag::before{content:"$ ";color:var(--mint)}
+.hero p{max-width:40ch;color:var(--ink)}
+.soon{display:inline-block;margin-top:18px;font:700 14px Silkscreen,monospace;color:#1a1206;background:var(--gold);padding:6px 12px;border-bottom:3px solid #b98a2c}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btns a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;font:700 14px Silkscreen,monospace;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-bottom-width:4px}
+.btns a:hover{border-color:var(--mint);color:var(--mint)}
+.stage{justify-self:center;width:min(300px,78%)}
+.stage img{display:block;width:100%;height:auto;border-radius:22.5%;image-rendering:pixelated;box-shadow:0 0 0 4px #000,0 0 80px #7cffb233}
+.cursor{display:inline-block;width:.55em;height:1em;background:var(--gold);vertical-align:-.12em;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;gap:20px;padding-block:20px 48px}.stage{order:-1;width:132px;justify-self:start}.back{margin-bottom:6px}}
+</style>
+<header class="hero">
+  <div class="rain" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <a class="back" href="../">&lt; All apps by Emanuel Botros</a>
+      <h1>RootRaid</h1>
+      <p class="tag">learn real code, pull the heist<span class="cursor" aria-hidden="true"></span></p>
+      <p>A pixel spy game where every move is a real command. Break into Halcyon Labs with Linux, follow the stolen money with SQL, and watch your agent act out every line you type.</p>
+      <span class="soon">Coming soon to iPhone</span>
+      <div class="btns"><a href="#support">Get support</a><a href="#privacy">Privacy policy</a></div>
+    </div>
+    <div class="stage"><img src="icon.png" width="512" height="512" alt="RootRaid app icon: a glowing pixel terminal with a mint prompt and a gold cursor"></div>
+  </div>
+</header>
+
+<style>
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:36px max(5vw,18px) 14px;max-width:1240px;margin:auto}
+.shots figure{flex:0 0 min(232px,62vw);margin:0;scroll-snap-align:center}
+.shots img{display:block;width:100%;height:auto;border:3px solid #000;box-shadow:0 0 0 3px var(--edge)}
+.shots figcaption{color:var(--soft);margin-top:10px;text-align:center;line-height:1.1}
+</style>
+<section class="shots" aria-label="Screenshots" tabindex="0">
+  <figure><img src="shot1.jpg" width="590" height="1277" alt="The agent in Halcyon's lobby while the terminal lists the rooms with ls"><figcaption>Every folder is a room</figcaption></figure>
+  <figure><img src="shot2.jpg" width="590" height="1277" loading="lazy" alt="A live network map while the terminal loops ssh over three relays"><figcaption>Take over whole networks</figcaption></figure>
+  <figure><img src="shot3.jpg" width="590" height="1277" loading="lazy" alt="SQL results grouped by door from Halcyon's badge log"><figcaption>Real SQL on stolen data</figcaption></figure>
+  <figure><img src="shot4.jpg" width="590" height="1277" loading="lazy" alt="The glowing NIGHTJAR core while the terminal shows its open ports"><figcaption>Shut down NIGHTJAR</figcaption></figure>
+  <figure><img src="shot5.jpg" width="590" height="1277" loading="lazy" alt="Mission complete card with three stars and the skills unlocked"><figcaption>Earn your stars</figcaption></figure>
+  <figure><img src="shot6.jpg" width="590" height="1277" loading="lazy" alt="The first screen asking what you're learning for"><figcaption>Pick your language</figcaption></figure>
+</section>
+
+<style>
+.how{padding-block:44px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.how h2{grid-column:1/-1;font-size:clamp(28px,4.4vw,40px);color:var(--ink)}
+.how h3{font-size:18px;color:var(--gold);margin-bottom:8px}
+.how p{color:var(--soft)}
+.langs{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.langs span{border:1px solid var(--mint);color:var(--mint);padding:2px 12px}
+.langs span.next{border-color:var(--edge);color:var(--soft)}
+@media(max-width:640px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap how">
+  <h2>How it plays</h2>
+  <div><h3>Real commands</h3><p>No made-up buttons. You type the same commands people use at work every day, and the game checks them like a real computer would.</p></div>
+  <div><h3>A world that reacts</h3><p>cd walks your agent into a room, ls lights up what's inside, and a query sends suspects into a lineup. You see every command happen.</p></div>
+  <div><h3>One story per language</h3><p>Each language gets its own campaign built around what it's really used for. Learn only the one you want.</p></div>
+  <div><h3>Zero to proficient</h3><p>Fifty missions per language, from your very first command to running servers and writing advanced queries.</p></div>
+  <div class="langs" aria-label="Languages"><span>Linux / Bash</span><span>SQL</span><span class="next">Python: in progress</span><span class="next">PowerShell: in progress</span></div>
+</section>
+
+<style>
+.sup{background:#10261c;margin-top:44px;border-block:3px solid var(--mint)}
+.sup .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.sup h2{font-size:28px;margin-bottom:10px;color:var(--mint)}
+.sup a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:700 14px Silkscreen,monospace;background:var(--mint);color:#06110b;text-decoration:none;border-bottom:4px solid #3fa56e}
+.mail{overflow-wrap:anywhere}
+</style>
+<section class="sup" id="support"><div class="wrap">
+  <div><h2>Support</h2><p>Stuck on a mission, found a bug or have an idea? Email <span class="mail">emanuel.botros24@gmail.com</span> and you'll hear back soon.</p></div>
+  <a href="mailto:emanuel.botros24@gmail.com">Email support</a>
+</div></section>
+
+<style>
+.pol{padding-block:44px 50px}.pol>*{max-width:680px}
+.pol h2{font-size:clamp(28px,4.4vw,40px)}
+.pol .date{color:var(--soft);margin:10px 0 20px}
+.pol h3{font-size:18px;color:var(--gold);margin:28px 0 8px}
+</style>
+<main class="wrap pol" id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="date">Last updated December 29, 2026</p>
+  <p>RootRaid is made by Emanuel Botros. The short version: the game does not collect any data about you.</p>
+  <h3>What stays on your phone</h3>
+  <p>Your progress, stars, chosen language and settings are saved on your phone with the app's local storage. They are never sent to me or to anyone else.</p>
+  <h3>No accounts, no tracking</h3>
+  <p>There is no sign in, no ads, no analytics, no in app purchases and no third party services. The game works without an internet connection.</p>
+  <h3>The commands you type</h3>
+  <p>Everything you type runs inside a simulated computer that lives in the game. Nothing you type is sent anywhere, and the game never connects to a real computer or network.</p>
+  <h3>Permissions</h3>
+  <p>RootRaid does not ask for your camera, photos, microphone, contacts, location or notifications.</p>
+  <h3>Deleting your data</h3>
+  <p>Deleting the app removes everything it saved.</p>
+  <h3>Children</h3>
+  <p>The game does not collect information from anyone, including children.</p>
+  <h3>Fiction</h3>
+  <p>Halcyon Labs, NIGHTJAR and every person, company and computer in the game are made up. It's a game for learning, not a security tool.</p>
+  <h3>If you email me</h3>
+  <p>I use your email address only to answer you.</p>
+  <h3>Changes and contact</h3>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions? Email <span class="mail">emanuel.botros24@gmail.com</span>.</p>
+</main>
+
+<style>footer{border-top:1px solid var(--edge);padding-block:22px;color:var(--soft)}</style>
+<footer><div class="wrap"><p>RootRaid by Emanuel Botros. <a href="../">All apps</a></p></div></footer>
+</body>
+</html>
